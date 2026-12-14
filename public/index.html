@@ -8,7 +8,7 @@
 <meta name="description" content="مجموعة STB في الرياض: المقاولات والإنشاءات، والسفر والسياحة عبر اس تي بي العالمية. اطلب عرض سعر لمشروعك أو أرسل طلب حجز رحلتك.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&family=Baloo+Bhaijaan+2:wght@500;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 /* STB World: ألوان الشعار كما هي. السماوي يقود نشاط السياحة، البرتقالي للفعل، الأحمر للتمييز الصغير.
    التخطيط: نموذج الطلب هو مركز الصفحة، وبطاقات الوجهات على هيئة بطاقة صعود برموز المطارات. */
@@ -65,7 +65,7 @@ body[data-view="home"] [data-on]:not([data-on~="home"]),body[data-view="travel"]
 <header class="top">
   <div class="wrap">
     <a class="lockup" href="#home" aria-label="STB">
-      <svg data-on="travel contracting" viewBox="0 0 2152 1294" role="img" aria-label="STB"><use href="#stb-logo"/></svg>
+      <svg viewBox="0 0 2152 1294" role="img" aria-label="STB"><use href="#stb-logo"/></svg>
       <span class="name" data-on="travel"><b>WORLD</b><span data-en="Travel &amp; Tourism">للسفر والسياحة</span></span>
       <span class="name" data-on="contracting"><b style="letter-spacing:0;font-size:18px" data-en="Contracting">المقاولات</b><span data-en="&amp; Construction">والإنشاءات</span></span>
     </a>
@@ -123,113 +123,134 @@ form .btn{width:100%;margin-top:16px;min-height:52px;font-size:19px}
 @media (max-width:420px){.grid{grid-template-columns:minmax(0,1fr)}.tab{font-size:13.5px}}
 </style>
 <main id="top">
-<div class="view classic" data-view="home">
+<div class="view c7" data-view="home">
 <style>
-.nav a[aria-current]{border-color:var(--sun)}
 @media (max-width:860px){.top .wrap{flex-wrap:wrap;row-gap:0;padding-top:8px}.nav{display:flex;order:9;flex-basis:100%;margin:0;gap:20px;overflow-x:auto;white-space:nowrap;padding-bottom:6px}}
 .dash{margin:0;padding:0;list-style:none;display:grid;gap:8px;color:var(--muted)}
 .dash li{display:flex;gap:10px;align-items:baseline}
 .dash li::before{content:"";width:14px;border-top:2px dashed var(--sun);flex:none;transform:translateY(-4px)}
-/* الصفحة الرئيسية: بوابة واحدة كلاسيكية. الشعار، اسم المجموعة، وأيقونتان فقط */
-.classic{--display:"Amiri","Noto Naskh Arabic","Times New Roman",serif}
-.gateway{background:var(--ink);color:#fff}
-body[data-view="home"]{background:var(--ink)}
-body[data-view="home"] .top{background:rgba(11,26,43,.96);border-bottom-color:#24384C}
-body[data-view="home"] .nav a{color:#fff}
-body[data-view="home"] .lang{background:transparent;color:#fff;border-color:#3A5068}
-body[data-view="home"] .lang:hover{border-color:#fff}
-.gateway{display:flex;flex-direction:column;min-height:calc(100vh - 73px);min-height:calc(100svh - 73px)}
-.gateway .wrap{width:100%;max-width:980px;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding-block:28px 28px}
-.gateway .logo{width:min(235px,60%);height:auto;color:#fff}
-.gateway .rule{display:block;width:64px;height:2px;background:var(--sun);margin-block:20px 12px}
-.gateway h1{font-size:clamp(34px,5vw,60px);font-weight:700;line-height:1.3}
-.gateway .place{color:#9FB4C6;font-size:clamp(15px,1.5vw,18px);margin-top:2px}
-.doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;width:100%;margin-top:26px}
-.door{display:flex;flex-direction:column;align-items:center;gap:14px;padding:32px 20px 28px;border:1px solid #2A3F55;border-top:3px solid #fff;background:#10233A;color:#fff;text-decoration:none;transition:background .15s,color .15s,border-color .15s}
-.door svg{width:78px;height:78px;stroke:currentColor}
-.door b{font:700 clamp(20px,2.9vw,32px)/1.4 var(--display)}
-.door:hover,.door:focus-visible{background:#fff;color:var(--ink);border-color:#fff}
-.reach{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;width:100%;margin-top:20px}
-.reach a,.reach button{display:flex;align-items:center;justify-content:center;gap:12px;min-height:58px;padding:10px 16px;border:1px solid #3A5068;background:transparent;color:#fff;font:600 18px/1.2 var(--body);text-decoration:none;cursor:pointer;transition:background .15s,color .15s}
-.reach svg{width:26px;height:26px;flex:none;stroke:currentColor}
-.reach button:hover{background:#fff;color:var(--ink);border-color:#fff}
-.reach .wa{background:#25D366;border-color:#25D366;color:var(--ink)}
-.reach .wa:hover{background:#3BE07A}
-.contact{width:min(440px,calc(100% - 32px));padding:0;border:1px solid var(--ink);border-top:3px solid var(--sun);background:#fff;color:var(--ink)}
-.contact::backdrop{background:rgba(5,12,22,.72)}
-.contact .in{padding:26px 26px 22px}
-.contact h2{font:700 30px/1.3 "Amiri","Noto Naskh Arabic",serif}
-.contact dl{margin:14px 0 20px}
-.contact dt{color:var(--muted);font-size:14px;padding-top:12px;border-top:1px solid var(--line)}
-.contact dd{margin:0;padding-bottom:12px;font-weight:600;font-size:17px}
-.contact dd a{color:var(--sky-deep)}
-.contact .row{display:flex;gap:10px}
-.contact .row>*{flex:1;display:flex;align-items:center;justify-content:center;min-height:48px;border:1px solid var(--ink);background:var(--ink);color:#fff;font:600 16px var(--body);text-decoration:none;cursor:pointer}
-.contact .row .wa{background:#25D366;border-color:#25D366;color:var(--ink)}
-.contact .row .x{background:#fff;color:var(--ink)}
-.gateway .foot{text-align:center;padding:16px 20px 18px;color:#9FB4C6;font-size:13.5px}
-.ticker{overflow:hidden;border-block:1px solid #24384C;direction:ltr;padding-block:15px}
+/* هادئ مؤسسي: أبيض واسع، بطاقات بيج مستديرة، أزرار حبّة، عناوين بوزن خفيف. تقسيم صفحة التعريف: مسار، اسم، وصف، بطاقة نبذة، ثم بطاقات */
+.c7-top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:48px;align-items:start;padding-block:52px 0}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;font-size:14px;color:#6B7680}
+.crumbs a{color:var(--ink);text-decoration:none}
+.crumbs a:hover{text-decoration:underline}
+.c7-top h1{font-size:clamp(34px,4.4vw,52px);line-height:1.35;margin-block:14px 6px}
+.c7-top .sub{font-size:17px;color:#6B7680}
+.c7-top .lead{margin-top:14px;font-size:clamp(17px,1.4vw,19px);line-height:1.95;color:#46525C;max-width:36em}
+.c7-top .facts{margin-top:22px}
+.c7-about{background:var(--beige);border-radius:16px;padding:28px 26px;display:flex;flex-direction:column;gap:16px}
+.c7-about h2{font-size:21px;margin:0}
+.c7-about ul{margin:0 0 6px;padding:0;list-style:none;display:grid;gap:12px;font-size:16px}
+.c7-about li span{color:#6B7680}
+.c7-about .row{display:flex;flex-wrap:wrap;gap:10px}
+.c7-about .row .btn{min-height:48px;padding-inline:24px;cursor:pointer}
+.c7-line{display:flex;margin-block:40px 30px}
+.c7-line i{flex:1;height:2px;background:var(--ink)}
+.c7-line b{flex:2;height:2px;background:var(--hair)}
+.c7-h{font-size:clamp(24px,2.8vw,32px);margin:0 0 22px}
+.c7-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;padding-bottom:56px}
+.c7-card{display:flex;flex-direction:column;background:var(--beige);border-radius:16px;overflow:hidden;text-decoration:none;color:inherit}
+.c7-card .art{display:grid;place-items:center;height:200px;background:#E9E5DC;color:var(--ink)}
+.c7-card .art svg{width:84px;height:84px;stroke:currentColor}
+.c7-card .art img,.c7-card .art .mark{width:150px;height:auto;color:#000}
+.c7-card .body{padding:26px 26px 28px;display:flex;flex-direction:column;gap:12px;flex:1}
+.c7-card h3{font-size:clamp(24px,2.4vw,30px);margin:0;line-height:1.35}
+.c7-card p{font-size:16px;line-height:1.85;color:#46525C}
+.c7-card .more{align-self:flex-start;margin-top:6px;display:inline-flex;align-items:center;min-height:46px;padding:0 24px;border-radius:999px;border:1px solid var(--ink);font-weight:500;color:var(--ink);transition:background .15s,color .15s}
+.c7-card:hover .more,.c7-card:focus-visible .more{background:var(--ink);color:#fff}
+.c7-form{padding-block:44px 8px}
+.c7-form .wrap{max-width:780px}
+.ticker{overflow:hidden;border-block:1px solid #ECE9E2;direction:ltr;padding-block:15px}
 .ticker .track{display:flex;width:max-content;animation:stb-ticker 32s linear infinite}
-.ticker span{display:flex;align-items:center;white-space:nowrap;font:600 14px/1 "IBM Plex Sans Arabic",Tahoma,sans-serif;letter-spacing:.26em;color:#C3D3DF}
-.ticker i{width:7px;height:7px;border-radius:50%;margin-inline:22px;background:var(--sun);flex:none}
+.ticker span{display:flex;align-items:center;white-space:nowrap;font:500 13.5px/1 Tahoma,sans-serif;letter-spacing:.26em;color:#6B7680}
+.ticker i{width:6px;height:6px;border-radius:50%;margin-inline:22px;background:var(--sun);flex:none}
 .ticker i:nth-of-type(3n+2){background:var(--sky)}.ticker i:nth-of-type(3n){background:var(--aqua)}
 @keyframes stb-ticker{to{transform:translateX(-50%)}}
-@media (max-width:860px){body[data-view="home"] .nav{display:none}}
-@media (max-width:560px){.gateway .wrap{padding-block:28px 28px}.gateway .logo{width:min(230px,66%)}.gateway .rule{margin-block:18px 12px}.doors{gap:12px;margin-top:24px}.reach{gap:12px;margin-top:12px}.reach a,.reach button{min-height:54px;font-size:16.5px;gap:9px}.reach svg{width:22px;height:22px}.gateway .wrap{padding-block:20px 22px}.gateway .logo{width:min(200px,58%)}.door{gap:12px;padding:26px 8px 22px}.door svg{width:60px;height:60px}.door b{font-size:19px;line-height:1.45}.ticker{padding-block:13px}.ticker span{font-size:12.5px;letter-spacing:.22em}.ticker i{margin-inline:16px}}
+.c7-foot{text-align:center;padding:18px 20px;color:#6B7680;font-size:13.5px}
+@media (max-width:860px){body[data-view="home"] .nav{display:none}.c7-top{grid-template-columns:minmax(0,1fr);gap:28px;padding-block:32px 0}.c7-line{margin-block:32px 26px}.c7-cards{grid-template-columns:minmax(0,1fr);gap:20px;padding-bottom:40px}.c7-card .art{height:170px}.c7-form{padding-block:32px 0}.ticker span{font-size:12px;letter-spacing:.22em}.ticker i{margin-inline:16px}}
 </style>
-<section class="gateway">
-  <div class="wrap">
-    <svg class="logo" viewBox="0 0 2152 1294" role="img" aria-label="STB"><use href="#stb-logo"/></svg>
-    <span class="rule"></span>
+<section class="wrap c7-top">
+  <div>
+    <nav class="crumbs" aria-label="Breadcrumb"><span data-en="Home">الرئيسية</span><span>‹</span><span data-en="STB Group">مجموعة STB</span></nav>
     <h1 data-en="STB Group">مجموعة STB</h1>
-    <p class="place" data-en="Riyadh · Kingdom of Saudi Arabia">الرياض · المملكة العربية السعودية</p>
-    <div class="doors">
-      <a class="door" href="#contracting" style="border-top-color:var(--sun)">
-        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 21h20M5 21V8l7-4v17M12 11h7v10M8 10v.01M8 14v.01M8 18v.01M15.5 14.5v.01M15.5 18v.01"/></svg>
-        <b data-en="Projects &amp; Construction">المشروعات والإنشاءات</b>
-      </a>
-      <a class="door" href="#travel" style="border-top-color:var(--sky)">
-        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg>
-        <b data-en="Travel &amp; Tourism Services">خدمات السفر والسياحة</b>
-      </a>
-    </div>
-    <div class="reach">
-      <button type="button" id="contactBtn">
-        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
-        <span data-en="Contact us">تواصل معنا</span>
-      </button>
-      <a class="wa" href="https://wa.me/966570006347" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7L4 20z"/><path d="M9 11h.01M12 11h.01M15 11h.01"/></svg>
-        <span data-en="WhatsApp">واتساب</span>
-      </a>
-    </div>
-    <div hidden><span id="waRowT"></span><span id="waRowD"></span><span id="emRowT"></span><span id="emRowD"></span></div>
+    <p class="sub" data-en="Riyadh · Kingdom of Saudi Arabia">الرياض · المملكة العربية السعودية</p>
+    <p class="lead" data-en="A group headquartered in Riyadh, working in two sectors: contracting, construction and infrastructure, and travel and tourism through STB World. In both, we are committed to clarity, precision and respect for deadlines.">مجموعة مقرّها الرياض تعمل في قطاعين: المقاولات والإنشاءات والبنية التحتية، والسفر والسياحة عبر اس تي بي العالمية. نلتزم في كليهما بالوضوح والدقة واحترام المواعيد.</p>
   </div>
-  <div class="ticker" aria-hidden="true"><div class="track"><span>CONTRACTING<i></i>CONSTRUCTION<i></i>INFRASTRUCTURE<i></i>FIT-OUT<i></i>RENOVATION<i></i>FLIGHTS<i></i>HOTELS<i></i>HOLIDAY PACKAGES<i></i>VISAS<i></i>RIYADH<i></i>SAUDI ARABIA<i></i></span><span>CONTRACTING<i></i>CONSTRUCTION<i></i>INFRASTRUCTURE<i></i>FIT-OUT<i></i>RENOVATION<i></i>FLIGHTS<i></i>HOTELS<i></i>HOLIDAY PACKAGES<i></i>VISAS<i></i>RIYADH<i></i>SAUDI ARABIA<i></i></span></div></div>
-  <p class="foot" data-en="© 2026 STB. All rights reserved.">© 2026 STB. جميع الحقوق محفوظة.</p>
+  <div class="c7-about">
+    <h2 data-en="About us">نبذة عنا</h2>
+    <ul>
+      <li><span data-en="Headquarters:">المقر الرئيسي:</span> <b data-en="Riyadh" style="font-weight:500">الرياض</b></li>
+      <li><span data-en="Sectors:">قطاعات العمل:</span> <b data-en="Two sectors" style="font-weight:500">قطاعان</b></li>
+      <li><span data-en="Country:">الدولة:</span> <b data-en="Kingdom of Saudi Arabia" style="font-weight:500">المملكة العربية السعودية</b></li>
+    </ul>
+    <h2 data-en="Contact us">تواصل معنا</h2>
+    <div class="row">
+      <a class="btn" href="https://wa.me/966570006347" target="_blank" rel="noopener" data-en="WhatsApp">واتساب</a>
+      <button class="btn ghost open-contact" type="button" data-en="Contact details">بيانات التواصل</button>
+    </div>
+  </div>
 </section>
+<div class="wrap"><figure class="c7-banner"><img class="ph" src="https://images.unsplash.com/photo-1694018359679-49465b4c0d61?auto=format&amp;fit=crop&amp;w=1600&amp;h=620&amp;q=70" alt="الرياض" loading="lazy" decoding="async" onerror="this.remove()"></figure></div>
+<div class="wrap"><div class="c7-line"><i></i><b></b></div></div>
+<section class="wrap">
+  <h2 class="c7-h" data-en="Group sectors">قطاعات المجموعة</h2>
+  <div class="c7-cards">
+    <a class="c7-card" href="#contracting">
+      <div class="art"><svg viewBox="0 0 24 24" fill="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 21h20M5 21V8l7-4v17M12 11h7v10M8 10v.01M8 14v.01M8 18v.01M15.5 14.5v.01M15.5 18v.01"/></svg><img class="ph" src="https://images.unsplash.com/photo-1485083269755-a7b559a4fe5e?auto=format&amp;fit=crop&amp;w=900&amp;h=520&amp;q=70" alt="" loading="lazy" decoding="async" onerror="this.remove()"></div>
+      <div class="body">
+        <h3 data-en="Contracting &amp; Construction">المقاولات والإنشاءات</h3>
+        <p data-en="Construction and infrastructure works, and finishing and fit-out of commercial sites, from the site visit to handover.">أعمال إنشائية وبنية تحتية، وتشطيب وتجهيز المواقع التجارية، من المعاينة حتى التسليم.</p>
+        <span class="more" data-en="Learn more">اعرف المزيد</span>
+      </div>
+    </a>
+    <a class="c7-card" href="#travel">
+      <div class="art"><svg viewBox="0 0 24 24" fill="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg><img class="ph" src="https://images.unsplash.com/photo-1593182440709-4b7b56482c55?auto=format&amp;fit=crop&amp;w=900&amp;h=520&amp;q=70" alt="" loading="lazy" decoding="async" onerror="this.remove()"></div>
+      <div class="body">
+        <h3 data-en="Travel &amp; Tourism">السفر والسياحة</h3>
+        <p data-en="Flights, hotels, holiday packages and visas, through one request handled by the STB World team.">طيران، فنادق، باقات سياحية وتأشيرات، بطلب واحد يتولّاه فريق اس تي بي العالمية.</p>
+        <span class="more" data-en="Learn more">اعرف المزيد</span>
+      </div>
+    </a>
+  </div>
+</section>
+<div class="ticker" aria-hidden="true"><div class="track"><span>CONTRACTING<i></i>CONSTRUCTION<i></i>INFRASTRUCTURE<i></i>FIT-OUT<i></i>RENOVATION<i></i>FLIGHTS<i></i>HOTELS<i></i>HOLIDAY PACKAGES<i></i>VISAS<i></i>RIYADH<i></i>SAUDI ARABIA<i></i></span><span>CONTRACTING<i></i>CONSTRUCTION<i></i>INFRASTRUCTURE<i></i>FIT-OUT<i></i>RENOVATION<i></i>FLIGHTS<i></i>HOTELS<i></i>HOLIDAY PACKAGES<i></i>VISAS<i></i>RIYADH<i></i>SAUDI ARABIA<i></i></span></div></div>
+<p class="c7-foot" data-en="© 2026 STB. All rights reserved. Photos: Unsplash.">© 2026 STB. جميع الحقوق محفوظة. الصور: Unsplash.</p>
+<div hidden><span id="waRowT"></span><span id="waRowD"></span><span id="emRowT"></span><span id="emRowD"></span></div>
 </div>
 
 <div class="view" data-view="travel" hidden>
-<section class="hero">
-  <svg class="route" viewBox="0 0 980 360" fill="none" aria-hidden="true">
-    <path d="M10 330 Q 520 360 940 40" stroke="#ED8115" stroke-width="5" stroke-dasharray="14 12" stroke-linecap="round"/>
-    <path d="M30 352 Q 380 372 610 262" stroke="#54ABE1" stroke-width="16" stroke-linecap="round"/>
-    <path d="M640 246 Q 760 180 836 92" stroke="#ED8115" stroke-width="16" stroke-linecap="round"/>
-    <path d="M856 68 Q 900 16 926 -30" stroke="#E8202B" stroke-width="16" stroke-linecap="round"/>
-  </svg>
-  <div class="wrap">
-    <div>
-      <p class="eyebrow" data-en="STB World · Riyadh, Saudi Arabia">اس تي بي العالمية · الرياض، المملكة العربية السعودية</p>
-      <h1 data-en="Your next trip starts with <em>one request</em>">رحلتك القادمة تبدأ <em>بطلب واحد</em></h1>
+<section class="wrap c7-top">
+  <div>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="#home" data-en="Home">الرئيسية</a><span>‹</span><span data-en="Group sectors">قطاعات المجموعة</span><span>‹</span><span data-en="Travel &amp; Tourism">السفر والسياحة</span></nav>
+    <h1 data-en="Travel &amp; Tourism">السفر والسياحة</h1>
+    <p class="sub" dir="auto" data-en="STB World · Riyadh">اس تي بي العالمية · STB World</p>
       <p class="lead" data-en="Flights, hotels, holiday packages and visas. Tell us where you want to go, and the STB World team will come back to you with the right offer.">طيران، فنادق، باقات سياحية وتأشيرات. أخبرنا بوجهتك، ويتواصل معك فريق اس تي بي العالمية بالعرض المناسب.</p>
       <ul class="facts">
         <li><i style="background:var(--sky)"></i><span data-en="Flights &amp; hotels">طيران وفنادق</span></li>
         <li><i style="background:var(--sun)"></i><span data-en="Packages inside and outside the Kingdom">باقات داخل المملكة وخارجها</span></li>
         <li><i style="background:var(--flare)"></i><span data-en="Visas &amp; travel services">تأشيرات وخدمات سفر</span></li>
       </ul>
+  </div>
+  <div class="c7-about">
+    <h2 data-en="About the sector">نبذة عن القطاع</h2>
+    <ul>
+      <li><span data-en="Trade name:">الاسم التجاري:</span> <b style="font-weight:500" dir="ltr">STB World</b></li>
+      <li><span data-en="Headquarters:">المقر:</span> <b style="font-weight:500" data-en="Riyadh">الرياض</b></li>
+      <li><span data-en="Services:">الخدمات:</span> <b style="font-weight:500" data-en="Flights, hotels, packages, visas">طيران، فنادق، باقات، تأشيرات</b></li>
+    </ul>
+    <h2 data-en="Contact us">تواصل معنا</h2>
+    <div class="row">
+      <a class="btn" href="#request" data-en="Request a booking">اطلب حجزك</a>
+      <a class="btn ghost" href="https://wa.me/966570006347" target="_blank" rel="noopener" data-en="WhatsApp">واتساب</a>
     </div>
-
+  </div>
+</section>
+<div class="wrap">
+  <div class="c7-gallery" tabindex="0" aria-label="صور"><figure><img class="ph" src="https://images.unsplash.com/photo-1593182440709-4b7b56482c55?auto=format&amp;fit=crop&amp;w=1100&amp;h=690&amp;q=70" alt="جناح طائرة فوق السحاب" loading="lazy" decoding="async" onerror="this.remove()"></figure><figure><img class="ph" src="https://images.unsplash.com/photo-1589561454226-796a8aa89b05?auto=format&amp;fit=crop&amp;w=1100&amp;h=690&amp;q=70" alt="إسطنبول والبوسفور" loading="lazy" decoding="async" onerror="this.remove()"></figure><figure><img class="ph" src="https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?auto=format&amp;fit=crop&amp;w=1100&amp;h=690&amp;q=70" alt="منتجع في المالديف" loading="lazy" decoding="async" onerror="this.remove()"></figure></div>
+  <p class="c7-note" data-en="Illustrative photos · Unsplash">صور توضيحية · Unsplash</p>
+</div>
+<section class="c7-form">
+  <div class="wrap">
     <div class="ticket" id="request">
       <div class="ticket-head">
         <h2 data-en="Booking request">طلب حجز</h2>
@@ -380,14 +401,14 @@ section.block{padding-block:72px;scroll-margin-top:72px}
       <button class="chip" type="button" aria-pressed="false" data-filter="out" data-en="Outside the Kingdom">خارج المملكة</button>
     </div>
     <div class="passes" id="passes">
-      <article class="pass" data-zone="in"><div class="stub" style="background:var(--aqua)"><span>RUH</span><span class="fly"></span><span>ULH</span></div><div class="body"><h3 data-en="AlUla">العلا</h3><p data-en="Hegra, the old town and desert nights.">الحِجر، البلدة القديمة وليالي الصحراء.</p><button type="button" data-dest data-en="Request an offer">اطلب عرضاً</button></div></article>
-      <article class="pass" data-zone="in"><div class="stub" style="background:var(--aqua)"><span>RUH</span><span class="fly"></span><span>AHB</span></div><div class="body"><h3 data-en="Abha">أبها</h3><p data-en="Asir mountains, cool weather and Al Soudah.">جبال عسير، الأجواء المعتدلة والسودة.</p><button type="button" data-dest data-en="Request an offer">اطلب عرضاً</button></div></article>
-      <article class="pass" data-zone="in"><div class="stub" style="background:var(--aqua)"><span>RUH</span><span class="fly"></span><span>JED</span></div><div class="body"><h3 data-en="Jeddah">جدة</h3><p data-en="Red Sea waterfront and historic Al-Balad.">واجهة البحر الأحمر وجدة التاريخية.</p><button type="button" data-dest data-en="Request an offer">اطلب عرضاً</button></div></article>
-      <article class="pass" data-zone="in"><div class="stub" style="background:var(--aqua)"><span>RUH</span><span class="fly"></span><span>TIF</span></div><div class="body"><h3 data-en="Taif">الطائف</h3><p data-en="Rose farms, Al Hada and Al Shafa heights.">مزارع الورد ومرتفعات الهدا والشفا.</p><button type="button" data-dest data-en="Request an offer">اطلب عرضاً</button></div></article>
-      <article class="pass" data-zone="out"><div class="stub" style="background:var(--sun)"><span>RUH</span><span class="fly"></span><span>IST</span></div><div class="body"><h3 data-en="Istanbul">إسطنبول</h3><p data-en="The Bosphorus, bazaars and family trips.">البوسفور، الأسواق ورحلات العائلة.</p><button type="button" data-dest data-en="Request an offer">اطلب عرضاً</button></div></article>
-      <article class="pass" data-zone="out"><div class="stub" style="background:var(--sun)"><span>RUH</span><span class="fly"></span><span>CAI</span></div><div class="body"><h3 data-en="Cairo">القاهرة</h3><p data-en="The Pyramids, the Nile and old Cairo.">الأهرامات، النيل والقاهرة القديمة.</p><button type="button" data-dest data-en="Request an offer">اطلب عرضاً</button></div></article>
-      <article class="pass" data-zone="out"><div class="stub" style="background:var(--sun)"><span>RUH</span><span class="fly"></span><span>TBS</span></div><div class="body"><h3 data-en="Tbilisi">تبليسي</h3><p data-en="Georgia's nature and mountain resorts.">طبيعة جورجيا ومنتجعاتها الجبلية.</p><button type="button" data-dest data-en="Request an offer">اطلب عرضاً</button></div></article>
-      <article class="pass" data-zone="out"><div class="stub" style="background:var(--sun)"><span>RUH</span><span class="fly"></span><span>MLE</span></div><div class="body"><h3 data-en="Maldives">المالديف</h3><p data-en="Island resorts and honeymoon stays.">منتجعات الجزر ورحلات شهر العسل.</p><button type="button" data-dest data-en="Request an offer">اطلب عرضاً</button></div></article>
+      <article class="pass" data-zone="in"><div class="photo"><img class="" src="https://images.unsplash.com/photo-1733757361453-5f493624a734?auto=format&amp;fit=crop&amp;w=640&amp;h=400&amp;q=70" alt="" loading="lazy" decoding="async" onerror="this.remove()"></div><div class="stub" style="background:var(--aqua)"><span>RUH</span><span class="fly"></span><span>ULH</span></div><div class="body"><h3 data-en="AlUla">العلا</h3><p data-en="Hegra, the old town and desert nights.">الحِجر، البلدة القديمة وليالي الصحراء.</p><button type="button" data-dest data-en="Request an offer">اطلب عرضاً</button></div></article>
+      <article class="pass" data-zone="in"><div class="photo"><img class="" src="https://images.unsplash.com/photo-1660841699513-bd3d3322c17f?auto=format&amp;fit=crop&amp;w=640&amp;h=400&amp;q=70" alt="" loading="lazy" decoding="async" onerror="this.remove()"></div><div class="stub" style="background:var(--aqua)"><span>RUH</span><span class="fly"></span><span>AHB</span></div><div class="body"><h3 data-en="Abha">أبها</h3><p data-en="Asir mountains, cool weather and Al Soudah.">جبال عسير، الأجواء المعتدلة والسودة.</p><button type="button" data-dest data-en="Request an offer">اطلب عرضاً</button></div></article>
+      <article class="pass" data-zone="in"><div class="photo"><img class="" src="https://images.unsplash.com/photo-1699954669485-812988f5c2db?auto=format&amp;fit=crop&amp;w=640&amp;h=400&amp;q=70" alt="" loading="lazy" decoding="async" onerror="this.remove()"></div><div class="stub" style="background:var(--aqua)"><span>RUH</span><span class="fly"></span><span>JED</span></div><div class="body"><h3 data-en="Jeddah">جدة</h3><p data-en="Red Sea waterfront and historic Al-Balad.">واجهة البحر الأحمر وجدة التاريخية.</p><button type="button" data-dest data-en="Request an offer">اطلب عرضاً</button></div></article>
+      <article class="pass" data-zone="in"><div class="photo"><img class="" src="https://images.unsplash.com/photo-1589097454954-77ef3395bfa2?auto=format&amp;fit=crop&amp;w=640&amp;h=400&amp;q=70" alt="" loading="lazy" decoding="async" onerror="this.remove()"></div><div class="stub" style="background:var(--aqua)"><span>RUH</span><span class="fly"></span><span>TIF</span></div><div class="body"><h3 data-en="Taif">الطائف</h3><p data-en="Rose farms, Al Hada and Al Shafa heights.">مزارع الورد ومرتفعات الهدا والشفا.</p><button type="button" data-dest data-en="Request an offer">اطلب عرضاً</button></div></article>
+      <article class="pass" data-zone="out"><div class="photo"><img class="" src="https://images.unsplash.com/photo-1589561454226-796a8aa89b05?auto=format&amp;fit=crop&amp;w=640&amp;h=400&amp;q=70" alt="" loading="lazy" decoding="async" onerror="this.remove()"></div><div class="stub" style="background:var(--sun)"><span>RUH</span><span class="fly"></span><span>IST</span></div><div class="body"><h3 data-en="Istanbul">إسطنبول</h3><p data-en="The Bosphorus, bazaars and family trips.">البوسفور، الأسواق ورحلات العائلة.</p><button type="button" data-dest data-en="Request an offer">اطلب عرضاً</button></div></article>
+      <article class="pass" data-zone="out"><div class="photo"><img class="" src="https://images.unsplash.com/photo-1600520611035-84157ad4084d?auto=format&amp;fit=crop&amp;w=640&amp;h=400&amp;q=70" alt="" loading="lazy" decoding="async" onerror="this.remove()"></div><div class="stub" style="background:var(--sun)"><span>RUH</span><span class="fly"></span><span>CAI</span></div><div class="body"><h3 data-en="Cairo">القاهرة</h3><p data-en="The Pyramids, the Nile and old Cairo.">الأهرامات، النيل والقاهرة القديمة.</p><button type="button" data-dest data-en="Request an offer">اطلب عرضاً</button></div></article>
+      <article class="pass" data-zone="out"><div class="photo"><img class="" src="https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&amp;fit=crop&amp;w=640&amp;h=400&amp;q=70" alt="" loading="lazy" decoding="async" onerror="this.remove()"></div><div class="stub" style="background:var(--sun)"><span>RUH</span><span class="fly"></span><span>TBS</span></div><div class="body"><h3 data-en="Tbilisi">تبليسي</h3><p data-en="Georgia's nature and mountain resorts.">طبيعة جورجيا ومنتجعاتها الجبلية.</p><button type="button" data-dest data-en="Request an offer">اطلب عرضاً</button></div></article>
+      <article class="pass" data-zone="out"><div class="photo"><img class="" src="https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?auto=format&amp;fit=crop&amp;w=640&amp;h=400&amp;q=70" alt="" loading="lazy" decoding="async" onerror="this.remove()"></div><div class="stub" style="background:var(--sun)"><span>RUH</span><span class="fly"></span><span>MLE</span></div><div class="body"><h3 data-en="Maldives">المالديف</h3><p data-en="Island resorts and honeymoon stays.">منتجعات الجزر ورحلات شهر العسل.</p><button type="button" data-dest data-en="Request an offer">اطلب عرضاً</button></div></article>
     </div>
   </div>
 </section>
@@ -425,6 +446,21 @@ section.block{padding-block:72px;scroll-margin-top:72px}
 .card-id dd{margin:0;font-weight:600}
 @media (max-width:820px){.about{grid-template-columns:minmax(0,1fr);gap:28px}}
 </style>
+
+<section class="wrap">
+  <div class="c7-line"><i></i><b></b></div>
+  <h2 class="c7-h" data-en="Group sectors">قطاعات المجموعة</h2>
+  <div class="c7-cards">
+    <a class="c7-card" href="#contracting">
+      <div class="art"><svg viewBox="0 0 24 24" fill="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 21h20M5 21V8l7-4v17M12 11h7v10M8 10v.01M8 14v.01M8 18v.01M15.5 14.5v.01M15.5 18v.01"/></svg><img class="ph" src="https://images.unsplash.com/photo-1485083269755-a7b559a4fe5e?auto=format&amp;fit=crop&amp;w=900&amp;h=520&amp;q=70" alt="" loading="lazy" decoding="async" onerror="this.remove()"></div>
+      <div class="body"><h3 data-en="Contracting &amp; Construction">المقاولات والإنشاءات</h3><p data-en="Construction and infrastructure works, and fit-out of commercial sites.">أعمال إنشائية وبنية تحتية، وتشطيب وتجهيز المواقع التجارية.</p><span class="more" data-en="Learn more">اعرف المزيد</span></div>
+    </a>
+    <a class="c7-card" href="#home">
+      <div class="art"><svg class="mark" viewBox="0 0 2152 1294" role="img" aria-label="STB"><use href="#stb-logo"/></svg></div>
+      <div class="body"><h3 data-en="STB Group">مجموعة STB</h3><p data-en="Back to the group page and all its sectors.">العودة إلى صفحة المجموعة وجميع قطاعاتها.</p><span class="more" data-en="Home page">الصفحة الرئيسية</span></div>
+    </a>
+  </div>
+</section>
 </div>
 
 <div class="view" data-view="contracting" hidden>
@@ -440,16 +476,11 @@ section.block{padding-block:72px;scroll-margin-top:72px}
 .darkband{background:var(--ink);color:#fff}
 .darkband .eyebrow{color:var(--aqua)}
 </style>
-<section class="hero build">
-  <svg class="route" viewBox="0 0 980 360" fill="none" aria-hidden="true">
-    <path d="M10 330 Q 520 360 940 40" stroke="#0B1A2B" stroke-width="4" stroke-dasharray="14 12" stroke-linecap="round"/>
-    <path d="M30 352 Q 380 372 610 262" stroke="#ED8115" stroke-width="16" stroke-linecap="round"/>
-    <path d="M640 246 Q 760 180 836 92" stroke="#0B1A2B" stroke-width="16" stroke-linecap="round"/>
-  </svg>
-  <div class="wrap">
-    <div>
-      <p class="eyebrow" data-en="STB · Contracting &amp; Construction">STB · المقاولات والإنشاءات</p>
-      <h1 data-en="Your project, <em>from drawing to handover</em>">مشروعك <em>من المخطط إلى التسليم</em></h1>
+<section class="wrap c7-top">
+  <div>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="#home" data-en="Home">الرئيسية</a><span>‹</span><span data-en="Group sectors">قطاعات المجموعة</span><span>‹</span><span data-en="Contracting &amp; Construction">المقاولات والإنشاءات</span></nav>
+    <h1 data-en="Contracting &amp; Construction">المقاولات والإنشاءات</h1>
+    <p class="sub" data-en="Construction · Infrastructure · Fit-out">إنشاءات · بنية تحتية · تشطيب وتجهيز</p>
       <p class="lead" data-en="General contracting, construction and infrastructure works, and finishing and fit-out of commercial sites. Send us your project details and we will prepare a quotation.">مقاولات عامة، أعمال إنشائية وبنية تحتية، وتشطيب وتجهيز المواقع التجارية. أرسل تفاصيل مشروعك لنعدّ لك عرض السعر.</p>
       <ul class="facts">
         <li><i style="background:var(--sun)"></i><span data-en="Construction works">أعمال إنشائية</span></li>
@@ -457,8 +488,27 @@ section.block{padding-block:72px;scroll-margin-top:72px}
         <li><i style="background:var(--ink)"></i><span data-en="Finishing &amp; fit-out">تشطيب وتجهيز</span></li>
         <li><i style="background:var(--sky)"></i><span data-en="Renovation &amp; maintenance">ترميم وصيانة</span></li>
       </ul>
+  </div>
+  <div class="c7-about">
+    <h2 data-en="About the sector">نبذة عن القطاع</h2>
+    <ul>
+      <li><span data-en="Sector:">القطاع:</span> <b style="font-weight:500" data-en="Contracting &amp; Construction">المقاولات والإنشاءات</b></li>
+      <li><span data-en="Headquarters:">المقر:</span> <b style="font-weight:500" data-en="Riyadh">الرياض</b></li>
+      <li><span data-en="Works:">الأعمال:</span> <b style="font-weight:500" data-en="Construction, infrastructure, fit-out, renovation">إنشاءات، بنية تحتية، تجهيز، ترميم</b></li>
+    </ul>
+    <h2 data-en="Contact us">تواصل معنا</h2>
+    <div class="row">
+      <a class="btn" href="#quote" data-en="Request a quote">اطلب عرض سعر</a>
+      <button class="btn ghost open-contact" type="button" data-en="Contact details">بيانات التواصل</button>
     </div>
-
+  </div>
+</section>
+<div class="wrap">
+  <div class="c7-gallery" tabindex="0" aria-label="صور"><figure><img class="ph" src="https://images.unsplash.com/photo-1485083269755-a7b559a4fe5e?auto=format&amp;fit=crop&amp;w=1100&amp;h=690&amp;q=70" alt="رافعات في موقع إنشاء" loading="lazy" decoding="async" onerror="this.remove()"></figure><figure><img class="ph" src="https://images.unsplash.com/photo-1503708928676-1cb796a0891e?auto=format&amp;fit=crop&amp;w=1100&amp;h=690&amp;q=70" alt="معدات أعمال طرق" loading="lazy" decoding="async" onerror="this.remove()"></figure><figure><img class="ph" src="https://images.unsplash.com/photo-1718816281270-ed6ef8357859?auto=format&amp;fit=crop&amp;w=1100&amp;h=690&amp;q=70" alt="موقع تجاري قيد التجهيز" loading="lazy" decoding="async" onerror="this.remove()"></figure></div>
+  <p class="c7-note" data-en="Illustrative photos of the type of work, not our own projects · Unsplash">صور توضيحية لطبيعة الأعمال، وليست من مشاريعنا · Unsplash</p>
+</div>
+<section class="c7-form">
+  <div class="wrap">
     <div class="ticket" id="quote">
       <div class="ticket-head">
         <h2 data-en="Quotation request">طلب عرض سعر</h2>
@@ -557,6 +607,21 @@ section.block{padding-block:72px;scroll-margin-top:72px}
     </ol>
   </div>
 </section>
+
+<section class="wrap">
+  <div class="c7-line"><i></i><b></b></div>
+  <h2 class="c7-h" data-en="Group sectors">قطاعات المجموعة</h2>
+  <div class="c7-cards">
+    <a class="c7-card" href="#travel">
+      <div class="art"><svg viewBox="0 0 24 24" fill="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg><img class="ph" src="https://images.unsplash.com/photo-1593182440709-4b7b56482c55?auto=format&amp;fit=crop&amp;w=900&amp;h=520&amp;q=70" alt="" loading="lazy" decoding="async" onerror="this.remove()"></div>
+      <div class="body"><h3 data-en="Travel &amp; Tourism">السفر والسياحة</h3><p data-en="Flights, hotels, packages and visas through STB World.">طيران، فنادق، باقات سياحية وتأشيرات عبر اس تي بي العالمية.</p><span class="more" data-en="Learn more">اعرف المزيد</span></div>
+    </a>
+    <a class="c7-card" href="#home">
+      <div class="art"><svg class="mark" viewBox="0 0 2152 1294" role="img" aria-label="STB"><use href="#stb-logo"/></svg></div>
+      <div class="body"><h3 data-en="STB Group">مجموعة STB</h3><p data-en="Back to the group page and all its sectors.">العودة إلى صفحة المجموعة وجميع قطاعاتها.</p><span class="more" data-en="Home page">الصفحة الرئيسية</span></div>
+    </a>
+  </div>
+</section>
 </div>
 </main>
 
@@ -569,6 +634,96 @@ footer a{color:#fff;text-decoration:none}
 footer a:hover{text-decoration:underline}
 footer .copy{flex-basis:100%;border-top:1px solid #24384C;padding-top:16px}
 </style>
+<style>
+/* الاتجاه ٧ · هادئ مؤسسي: يُطبَّق على الموقع كله فوق الأنماط السابقة */
+:root{--display:"Tajawal",Tahoma,sans-serif;--body:"Tajawal",Tahoma,sans-serif;--beige:#F7F5F0;--hair:#E3E0D9;--line:#E3E0D9;--muted:#56626C}
+body{color:#1F2A33}
+body[data-view="home"]{background:#fff}
+h1,h2,h3{font-weight:500!important;color:var(--ink)}
+.eyebrow{color:#6B7680!important;font-weight:400}
+.btn{background:var(--ink);color:#fff;border:1px solid var(--ink);font:500 16px/1.2 var(--body)}
+.btn:hover{background:#1B3148}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--beige)}
+.btn.wa{background:#25D366;border-color:#25D366;color:var(--ink)}
+.btn.wa:hover{background:#3BE07A}
+.top{background:rgba(255,255,255,.96);border-bottom:1px solid #ECE9E2}
+.nav a{font-weight:400}
+.nav a[aria-current]{border-color:var(--ink)}
+.lang{border:1px solid var(--ink);background:transparent;padding-inline:14px;font:500 14px var(--body)}
+.lockup .name{border-inline-start:1px solid var(--hair)}
+.lockup .name b{font-weight:700}
+.top .btn{font-size:15px}
+.hero,.hero.build{background:#fff}
+.hero .route{display:none}
+.hero h1{font-size:clamp(32px,4.6vw,52px);line-height:1.35}
+.hero h1 em,.build h1 em{background:none;color:var(--sky-deep)}
+.hero .lead{color:#46525C;line-height:1.95}
+.facts li{background:var(--beige);border:0;font-weight:400}
+.ticket,[dir=rtl] .ticket,.build .ticket,[dir=rtl] .build .ticket{background:var(--beige);border:0;border-radius:16px;box-shadow:none}
+.ticket-head h2{font-size:24px}
+.perf{border-top:1px solid var(--hair)}
+.tab{border:1px solid var(--hair);border-radius:999px;background:#fff;font:500 15px/1.2 var(--body)}
+.tab[aria-selected=true]{background:var(--ink);border-color:var(--ink)}
+.field label{font-weight:500}
+.field input,.field select,.field textarea{border:1px solid var(--hair);border-radius:10px;font-family:var(--body)}
+form .btn{font-size:17px}
+.result pre{background:#fff;border:1px solid var(--hair);font-family:var(--body)}
+section.block{padding-block:64px}
+.block h2{font-size:clamp(26px,3.2vw,36px);line-height:1.35}
+.services,.services.four{border:0;border-radius:0;gap:16px;overflow:visible}
+.services .svc,.services.four .svc,.services.four .svc:nth-child(odd),.services.four .svc:nth-child(n+3){background:var(--beige);border:0;border-radius:16px}
+.svc .pill{background:#fff!important}
+.svc .pill svg{stroke:var(--ink)}
+.svc h3{font-size:22px}
+.svc li::before,.dash li::before{border-top:1px solid var(--ink);width:10px}
+.svc a,.pass button{color:var(--ink);font:500 16px var(--body);text-decoration-thickness:1px}
+#destinations{background:#fff}
+.chip{border:1px solid var(--ink);font:500 15px var(--body)}
+.pass{background:var(--beige);border:0;border-radius:16px}
+.pass .stub{background:transparent!important;border-bottom:1px solid var(--hair);font:700 22px/1 var(--body);letter-spacing:.1em}
+.pass .stub .fly{border-top:1px dashed #9AA4AC}
+.pass .stub .fly::after{border-left-color:#9AA4AC}
+.pass h3{font-size:21px}
+#steps,.darkband{background:var(--beige);color:var(--ink)}
+#steps .intro{color:var(--muted)}
+.steps li{border-top:1px solid var(--ink)}
+.steps li::before{background:transparent;border:1px solid var(--ink);font:500 18px/1 var(--body)}
+.steps h3{font-size:21px}
+.steps p{color:var(--muted)}
+footer{background:#fff;color:var(--muted);border-top:1px solid #ECE9E2}
+footer svg{color:#000}
+footer a{color:var(--ink)}
+footer .copy{border-top:1px solid #ECE9E2}
+.mbar .btn{font-weight:500}
+.contact{width:min(440px,calc(100% - 32px));padding:0;border:0;border-radius:16px;background:#fff;color:var(--ink)}
+.contact::backdrop{background:rgba(5,12,22,.6)}
+.contact .in{padding:26px 26px 22px}
+.contact dl{margin:14px 0 20px}
+.contact dt{color:var(--muted);font-size:14px;padding-top:12px;border-top:1px solid var(--hair)}
+.contact dd{margin:0;padding-bottom:12px;font-weight:500;font-size:17px}
+.contact dd a{color:var(--sky-deep)}
+.contact .row{display:flex;gap:10px}
+.contact .row>*{flex:1;display:flex;align-items:center;justify-content:center;min-height:48px;border:1px solid var(--ink);background:var(--ink);color:#fff;text-decoration:none;cursor:pointer}
+.contact .row .wa{background:#25D366;border-color:#25D366;color:var(--ink)}
+.contact .row .x{background:#fff;color:var(--ink)}
+.contact h2{font:500 26px/1.3 var(--body)}
+.contact .row>*{border-radius:999px;font:500 16px var(--body)}
+@media (max-width:820px){.services .svc,.services.four .svc{border:0}}
+.c7-card .art{position:relative;overflow:hidden;height:230px}
+.c7-card .art img.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.c7-banner{margin:40px 0 0;border-radius:16px;overflow:hidden;aspect-ratio:21/8;background:#E9E5DC}
+.c7-banner img{width:100%;height:100%;object-fit:cover;display:block}
+.c7-gallery{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:40px;padding-bottom:4px;scrollbar-width:none}
+.c7-gallery::-webkit-scrollbar{display:none}
+.c7-gallery figure{flex:0 0 min(80%,600px);min-width:0;margin:0;scroll-snap-align:start;border-radius:16px;overflow:hidden;aspect-ratio:16/10;background:#E9E5DC}
+.c7-gallery img{width:100%;height:100%;object-fit:cover;display:block}
+.c7-note{margin-top:10px;font-size:13px;color:#6B7680}
+.pass .photo{aspect-ratio:16/10;background:#E9E5DC;overflow:hidden}
+.pass .photo img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:860px){.c7-banner{aspect-ratio:16/10;margin-top:30px}.c7-gallery{margin-top:30px;gap:12px}.c7-card .art{height:190px}}
+</style>
+
 <dialog class="contact" id="contactDlg" aria-labelledby="contactTitle">
   <div class="in">
     <h2 id="contactTitle" data-en="Contact us">تواصل معنا</h2>
@@ -596,7 +751,7 @@ footer .copy{flex-basis:100%;border-top:1px solid #24384C;padding-top:16px}
       <a href="#contracting" data-en="Contracting &amp; Construction">المقاولات والإنشاءات</a>
       <a href="#travel" data-en="Travel &amp; Tourism">السفر والسياحة</a>
     </nav>
-    <p class="copy" data-en="© 2026 STB. All rights reserved.">© 2026 STB. جميع الحقوق محفوظة.</p>
+    <p class="copy" data-en="© 2026 STB. All rights reserved. Destination and illustrative photos: Unsplash.">© 2026 STB. جميع الحقوق محفوظة. صور الوجهات والصور التوضيحية: Unsplash.</p>
   </div>
 </footer>
 
@@ -725,7 +880,7 @@ var STB_CONFIG = { whatsappTravel: "966570006347", whatsappContracting: "", emai
   if("IntersectionObserver" in window){var seen={};var io=new IntersectionObserver(function(es){es.forEach(function(e){seen[e.target.id]=e.isIntersecting});var on=seen.request||seen.quote;$$(".mbar").forEach(function(m){m.classList.toggle("off",!!on)})},{threshold:.15});["request","quote"].forEach(function(id){io.observe(document.getElementById(id))})}
 
   var dlg=$("#contactDlg");
-  $("#contactBtn").addEventListener("click",function(){ if(dlg.showModal) dlg.showModal(); else dlg.setAttribute("open","") });
+  $$(".open-contact").forEach(function(b){b.addEventListener("click",function(){ if(dlg.showModal) dlg.showModal(); else dlg.setAttribute("open","") })});
   $("#contactClose").addEventListener("click",function(){ if(dlg.close) dlg.close(); else dlg.removeAttribute("open") });
   dlg.addEventListener("click",function(e){ if(e.target===dlg&&dlg.close) dlg.close() });
 
