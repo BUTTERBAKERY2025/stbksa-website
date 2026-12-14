@@ -673,8 +673,6 @@ section.block{padding-block:64px}
 .block h2{font-size:clamp(26px,3.2vw,36px);line-height:1.35}
 .services,.services.four{border:0;border-radius:0;gap:16px;overflow:visible}
 .services .svc,.services.four .svc,.services.four .svc:nth-child(odd),.services.four .svc:nth-child(n+3){background:var(--beige);border:0;border-radius:16px}
-.svc .pill{background:#fff!important}
-.svc .pill svg{stroke:var(--ink)}
 .svc h3{font-size:22px}
 .svc li::before,.dash li::before{border-top:1px solid var(--ink);width:10px}
 .svc a,.pass button{color:var(--ink);font:500 16px var(--body);text-decoration-thickness:1px}
@@ -721,6 +719,35 @@ footer .copy{border-top:1px solid #ECE9E2}
 .c7-note{margin-top:10px;font-size:13px;color:#6B7680}
 .pass .photo{aspect-ratio:16/10;background:#E9E5DC;overflow:hidden}
 .pass .photo img{width:100%;height:100%;object-fit:cover;display:block}
+/* ألوان الهوية: شريط الشعار الثلاثي (سماوي، برتقالي، أحمر) كتوقيع، ولون قائد لكل قطاع: البرتقالي للمقاولات والسماوي للسفر */
+body{--tri:linear-gradient(90deg,var(--sky) 0 33.34%,var(--sun) 33.34% 66.67%,var(--flare) 66.67% 100%);--acc:var(--ink);--acc-ink:#fff}
+body[data-view="contracting"]{--acc:var(--sun);--acc-ink:var(--ink)}
+body[data-view="travel"]{--acc:var(--sky);--acc-ink:var(--ink)}
+.top{background:var(--tri) top/100% 3px no-repeat,rgba(255,255,255,.96)}
+footer{background:var(--tri) top/100% 3px no-repeat,#fff;border-top:0}
+.btn:not(.ghost):not(.wa){background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
+.btn:not(.ghost):not(.wa):hover{background:var(--acc);filter:brightness(1.07)}
+.nav a[aria-current]{border-color:var(--acc)}
+body[data-view="home"] .nav a[aria-current]{border-color:var(--sun)}
+.tab[aria-selected=true],.chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
+.steps li{border-top:2px solid var(--acc)}
+.steps li::before{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
+.c7-top h1::after{content:"";display:block;width:72px;height:4px;margin-top:14px;background:var(--acc)}
+body[data-view="home"] .c7-top h1::after{width:108px;background:var(--tri)}
+.c7-about{background:linear-gradient(var(--acc),var(--acc)) top/100% 4px no-repeat,var(--beige)}
+body[data-view="home"] .c7-about{background:var(--tri) top/100% 4px no-repeat,var(--beige)}
+.c7-line i{background:var(--tri)}
+.c7-card .art::after{content:"";position:absolute;inset-inline:0;bottom:0;height:6px;background:var(--tri)}
+.c7-card[href="#contracting"] .art::after{background:var(--sun)}
+.c7-card[href="#travel"] .art::after{background:var(--sky)}
+.c7-card[href="#contracting"]:hover .more,.c7-card[href="#contracting"]:focus-visible .more{background:var(--sun);border-color:var(--sun);color:var(--ink)}
+.c7-card[href="#travel"]:hover .more,.c7-card[href="#travel"]:focus-visible .more{background:var(--sky);border-color:var(--sky);color:var(--ink)}
+.svc a,.pass button{text-decoration-color:var(--acc);text-decoration-thickness:2px}
+.pass{border-top:4px solid var(--aqua)}
+.pass[data-zone="out"]{border-top-color:var(--sun)}
+.ticket,[dir=rtl] .ticket,.build .ticket,[dir=rtl] .build .ticket{background:linear-gradient(var(--acc),var(--acc)) top/100% 4px no-repeat,var(--beige)}
+.c7-gallery figure{border-bottom:5px solid var(--acc)}
+.contact{background:var(--tri) top/100% 4px no-repeat,#fff}
 @media (max-width:860px){.c7-banner{aspect-ratio:16/10;margin-top:30px}.c7-gallery{margin-top:30px;gap:12px}.c7-card .art{height:190px}}
 </style>
 
