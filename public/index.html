@@ -219,6 +219,7 @@ form .btn{width:100%;margin-top:16px;min-height:52px;font-size:19px}
 </div>
 
 <div class="view" data-view="travel" hidden>
+<div class="wrap"><figure class="c7-banner top"><img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&amp;fit=crop&amp;w=1600&amp;h=620&amp;q=70" alt="طائرة فوق السحاب" loading="lazy" decoding="async" onerror="this.remove()"></figure></div>
 <section class="wrap c7-top">
   <div>
     <nav class="crumbs" aria-label="Breadcrumb"><a href="#home" data-en="Home">الرئيسية</a><span>‹</span><span data-en="Group sectors">قطاعات المجموعة</span><span>‹</span><span data-en="Travel &amp; Tourism">السفر والسياحة</span></nav>
@@ -476,6 +477,7 @@ section.block{padding-block:72px;scroll-margin-top:72px}
 .darkband{background:var(--ink);color:#fff}
 .darkband .eyebrow{color:var(--aqua)}
 </style>
+<div class="wrap"><figure class="c7-banner top"><img src="https://images.unsplash.com/photo-1587582423116-ec07293f0395?auto=format&amp;fit=crop&amp;w=1600&amp;h=620&amp;q=70" alt="عامل على هيكل مبنى قيد الإنشاء" loading="lazy" decoding="async" onerror="this.remove()"></figure></div>
 <section class="wrap c7-top">
   <div>
     <nav class="crumbs" aria-label="Breadcrumb"><a href="#home" data-en="Home">الرئيسية</a><span>‹</span><span data-en="Group sectors">قطاعات المجموعة</span><span>‹</span><span data-en="Contracting &amp; Construction">المقاولات والإنشاءات</span></nav>
@@ -748,6 +750,39 @@ body[data-view="home"] .c7-about{background:var(--tri) top/100% 4px no-repeat,va
 .ticket,[dir=rtl] .ticket,.build .ticket,[dir=rtl] .build .ticket{background:linear-gradient(var(--acc),var(--acc)) top/100% 4px no-repeat,var(--beige)}
 .c7-gallery figure{border-bottom:5px solid var(--acc)}
 .contact{background:var(--tri) top/100% 4px no-repeat,#fff}
+/* جرعة لون أقوى: مساحات كاملة بألوان الهوية */
+body{--tint:var(--beige);--eyebrow:#6B7680}
+body[data-view="contracting"]{--tint:#FDECD8;--eyebrow:#9A5206}
+body[data-view="travel"]{--tint:#E2F1FB;--eyebrow:var(--sky-deep)}
+.eyebrow{color:var(--eyebrow)!important;font-weight:500}
+.c7-banner.top{margin-top:24px;border-bottom:6px solid var(--acc)}
+.c7-about{background:linear-gradient(var(--acc),var(--acc)) top/100% 5px no-repeat,var(--tint)}
+.ticket,[dir=rtl] .ticket,.build .ticket,[dir=rtl] .build .ticket{background:linear-gradient(var(--acc),var(--acc)) top/100% 5px no-repeat,var(--tint)}
+.facts li{background:var(--tint)}
+#steps,.darkband{background:var(--acc);color:var(--ink)}
+#steps h2,.darkband h2,#steps h3,.darkband h3{color:var(--ink)}
+#steps .eyebrow,.darkband .eyebrow{color:var(--ink)!important}
+.steps li{border-top:2px solid var(--ink)}
+.steps li::before{background:var(--ink);border-color:var(--ink);color:#fff}
+.steps p{color:#14283B}
+.services .svc{border-top:5px solid var(--sky)!important;border-radius:16px}
+.services .svc:nth-child(4n+2){border-top-color:var(--sun)!important}
+.services .svc:nth-child(4n+3){border-top-color:var(--aqua)!important}
+.services .svc:nth-child(4n+4){border-top-color:var(--flare)!important}
+.c7-card[href="#contracting"]{background:#FDECD8}
+.c7-card[href="#travel"]{background:#E2F1FB}
+.c7-card[href="#contracting"] .more{background:var(--sun);border-color:var(--sun);color:var(--ink)}
+.c7-card[href="#travel"] .more{background:var(--sky);border-color:var(--sky);color:var(--ink)}
+.c7-card .art::after{height:8px}
+.ticker{background:var(--ink);border:0}
+.ticker span{color:#fff}
+footer{background:var(--tri) top/100% 4px no-repeat,var(--ink);color:#C3D3DF}
+footer svg{color:#fff}
+footer a{color:#fff}
+footer .copy{border-top:1px solid #24384C}
+.c7-foot{background:var(--ink);color:#C3D3DF;margin:0}
+.pass{border-top-width:5px}
+.chip{border-color:var(--acc)}
 @media (max-width:860px){.c7-banner{aspect-ratio:16/10;margin-top:30px}.c7-gallery{margin-top:30px;gap:12px}.c7-card .art{height:190px}}
 </style>
 
