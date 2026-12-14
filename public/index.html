@@ -501,6 +501,7 @@ section.block{padding-block:72px;scroll-margin-top:72px}
     <h2 data-en="Contact us">تواصل معنا</h2>
     <div class="row">
       <a class="btn" href="#quote" data-en="Request a quote">اطلب عرض سعر</a>
+      <a class="btn ghost" href="https://wa.me/966570005916" target="_blank" rel="noopener" data-en="WhatsApp">واتساب</a>
       <button class="btn ghost open-contact" type="button" data-en="Contact details">بيانات التواصل</button>
     </div>
   </div>
@@ -533,6 +534,7 @@ section.block{padding-block:72px;scroll-margin-top:72px}
         <div class="error" id="qError" role="alert" hidden></div>
         <button class="btn" type="submit" data-en="Prepare my request">جهّز طلبي</button>
         <p class="fine" data-en="The quotation is issued after the site visit and review of the drawings.">يصدر عرض السعر بعد معاينة الموقع ومراجعة المخططات.</p>
+        <p class="fine"><span data-en="Contracting WhatsApp:">واتساب المقاولات:</span> <a href="https://wa.me/966570005916" target="_blank" rel="noopener" dir="ltr" style="font-weight:600;color:#9A5206">+966 57 000 5916</a></p>
       </form>
       <div class="result" id="qResult" hidden>
         <h3 data-en="Your request is ready">طلبك جاهز</h3>
@@ -790,19 +792,20 @@ footer .copy{border-top:1px solid #24384C}
   <div class="in">
     <h2 id="contactTitle" data-en="Contact us">تواصل معنا</h2>
     <dl>
-      <dt data-en="WhatsApp">واتساب</dt><dd><a href="https://wa.me/966570006347" target="_blank" rel="noopener" dir="ltr">+966 57 000 6347</a></dd>
+      <dt data-en="WhatsApp · Travel &amp; Tourism">واتساب السفر والسياحة</dt><dd><a href="https://wa.me/966570006347" target="_blank" rel="noopener" dir="ltr">+966 57 000 6347</a></dd>
+      <dt data-en="WhatsApp · Contracting &amp; Construction">واتساب المقاولات والإنشاءات</dt><dd><a href="https://wa.me/966570005916" target="_blank" rel="noopener" dir="ltr">+966 57 000 5916</a></dd>
       <dt data-en="Headquarters">المقر الرئيسي</dt><dd data-en="Riyadh, Kingdom of Saudi Arabia">الرياض، المملكة العربية السعودية</dd>
       <dt data-en="Website">الموقع الإلكتروني</dt><dd dir="ltr" style="text-align:start">www.stbksa.com</dd>
     </dl>
     <div class="row">
-      <a class="wa" href="https://wa.me/966570006347" target="_blank" rel="noopener" data-en="Open WhatsApp">فتح واتساب</a>
+      <a class="wa" id="dlgWa" href="https://wa.me/966570006347" target="_blank" rel="noopener" data-en="Open WhatsApp">فتح واتساب</a>
       <button class="x" type="button" id="contactClose" data-en="Close">إغلاق</button>
     </div>
   </div>
 </dialog>
 
 <div class="mbar" data-on="travel"><a class="btn" href="#request" data-en="Request a booking">اطلب حجزك</a><a class="btn wa" href="https://wa.me/966570006347" target="_blank" rel="noopener" data-en="WhatsApp">واتساب</a></div>
-<div class="mbar" data-on="contracting"><a class="btn" href="#quote" data-en="Request a quote">اطلب عرض سعر</a></div>
+<div class="mbar" data-on="contracting"><a class="btn" href="#quote" data-en="Request a quote">اطلب عرض سعر</a><a class="btn wa" href="https://wa.me/966570005916" target="_blank" rel="noopener" data-en="WhatsApp">واتساب</a></div>
 
 <footer data-on="travel contracting">
   <div class="wrap">
@@ -819,7 +822,7 @@ footer .copy{border-top:1px solid #24384C}
 
 <script>
 /* إعدادات التواصل: أرقام واتساب بالصيغة الدولية بدون + ، والبريد الإلكتروني */
-var STB_CONFIG = { whatsappTravel: "966570006347", whatsappContracting: "", email: "" };
+var STB_CONFIG = { whatsappTravel: "966570006347", whatsappContracting: "966570005916", email: "" };
 
 (function(){
   var $=function(s){return document.querySelector(s)}, $$=function(s){return [].slice.call(document.querySelectorAll(s))};
@@ -845,6 +848,7 @@ var STB_CONFIG = { whatsappTravel: "966570006347", whatsappContracting: "", emai
     var h=location.hash.replace("#","");
     view=VIEWS.indexOf(h)>=0?h:"home";
     document.body.setAttribute("data-view",view);
+    var dw=document.getElementById("dlgWa"); if(dw) dw.href="https://wa.me/"+(view==="contracting"?STB_CONFIG.whatsappContracting:STB_CONFIG.whatsappTravel);
     $$(".view").forEach(function(v){v.hidden=v.getAttribute("data-view")!==view});
     $$(".nav a").forEach(function(a){ if(a.getAttribute("href")==="#"+view) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); });
     document.title=TITLES[view][lang==="ar"?0:1];
