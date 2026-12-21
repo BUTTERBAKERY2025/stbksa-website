@@ -19,7 +19,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TravelAgency", "name": "Al Alamiya Travel & Tourism", "alternateName": "العالمية للسفر والسياحة", "url": "https://www.stbksa.com/travel/", "image": "https://www.stbksa.com/img/og-alamiya.png", "telephone": "+966570006347", "email": "booking@stbksa.com", "address": {"@type": "PostalAddress", "addressCountry": "SA"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TravelAgency", "name": "Al Alamiya Travel & Tourism", "alternateName": "العالمية للسفر والسياحة", "legalName": "العالمية لخدمات السفر والسياحة · Al Alamiya Travel and Tourism Services", "url": "https://www.stbksa.com/travel/", "image": "https://www.stbksa.com/img/og-alamiya.png", "telephone": "+966570006347", "email": "booking@stbksa.com", "address": {"@type": "PostalAddress", "addressCountry": "SA"}}</script>
 <link rel="manifest" href="/travel/manifest.json">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -74,6 +74,8 @@ html{-webkit-tap-highlight-color:transparent}
   @keyframes scrIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
   body[data-screen="book"] footer,body[data-screen="mine"] footer{display:none}
   #tmain section.block{padding-block:26px;background:none}
+  #tmain section#steps{background:#012557;margin:8px 16px;border-radius:20px;padding-block:24px}
+  #tmain section#steps h2{color:#fff}
   #tmain section.block h2{font-size:24px;line-height:1.4}
   #tmain section.block .intro{font-size:15.5px;line-height:1.75;margin-top:6px}
   /* ---- app home ---- */
@@ -94,6 +96,12 @@ html{-webkit-tap-highlight-color:transparent}
   .ah-pay b{color:#D9BE8A}
   .ah-pay svg{width:18px;height:18px;color:#D9BE8A;flex:none}
   html[dir="ltr"] .ah-pay svg{transform:scaleX(-1)}
+  .ah-trust{display:flex;align-items:center;gap:12px;margin:10px 16px 0;padding:12px 16px;border-radius:14px;background:#fff;border:1px solid #D5DDEB;text-decoration:none;color:#012557}
+  .ah-trust svg{width:28px;height:28px;color:#C0954C;flex:none}
+  .ah-trust>span{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
+  .ah-trust b{font:700 15px var(--display)}
+  .ah-trust small{font-size:12.5px;color:#4B5B78}
+  .ah-trust em{font-style:normal;font-size:13.5px;font-weight:700;color:#80601F;flex:none}
   /* ---- swipe rows ---- */
   #passes,.pkgs{display:flex;grid-template-columns:none;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;margin-inline:-20px;padding:4px 20px 14px;scrollbar-width:none;margin-top:16px}
   #passes::-webkit-scrollbar,.pkgs::-webkit-scrollbar{display:none}
@@ -190,6 +198,7 @@ html{-webkit-tap-highlight-color:transparent}
       <a href="#destinations" data-en="Destinations">الوجهات</a>
       <a href="#packages" data-en="Packages">الباقات</a>
       <a href="#payment" data-en="Payment">الدفع</a>
+      <a href="#about" data-en="About us">من نحن</a>
       <a href="#faq" data-en="FAQ">الأسئلة الشائعة</a>
     </nav>
     <button class="lang" id="langBtn" type="button" aria-label="English">EN</button>
@@ -304,6 +313,7 @@ form .btn{width:100%;margin-top:16px;min-height:52px;font-size:19px}
     <a href="#request" data-go="group"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="9" r="3"/><circle cx="17" cy="10" r="2.5"/><path d="M2 20c0-3 3-5 6-5s6 2 6 5"/><path d="M15 15c3 0 6 1.5 6 5"/></svg></i><span data-en="Groups">مجموعات</span></a>
   </div>
   <a class="ah-pay" href="#payment"><span><span data-en="Pay in instalments with">قسّط رحلتك عبر</span> <b data-en="Tabby">تابي</b> <span data-en="and">و</span> <b data-en="Tamara">تمارا</b></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg></a>
+  <a class="ah-trust" href="#about"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.500-3 8-7 10-4-2-7-5.500-7-10V6l7-3z"/><path d="M9 12l2.200 2.200L15.500 10"/></svg><span><b data-en="Licensed travel office">مكتب سفر مرخّص</b><small><span data-en="Licence no.">رقم الترخيص</span> <span dir="ltr">470922984866</span></small></span><em data-en="About us">من نحن</em></a>
 </section>
 <div class="wrap"><figure class="c7-banner top"><img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&amp;fit=crop&amp;w=1600&amp;h=620&amp;q=70" alt="طائرة فوق السحاب" loading="lazy" decoding="async" onerror="this.remove()"></figure></div>
 <section class="wrap c7-top">
@@ -321,9 +331,10 @@ form .btn{width:100%;margin-top:16px;min-height:52px;font-size:19px}
       <a class="hero-pay" href="#payment"><span data-en="Pay in instalments with">قسّط رحلتك عبر</span> <b data-en="Tabby">تابي</b> <span data-en="and">و</span> <b data-en="Tamara">تمارا</b></a>
   </div>
   <div class="c7-about">
-    <h2 data-en="About the sector">نبذة عن القطاع</h2>
+    <h2 data-en="About us">نبذة عنا</h2>
     <ul>
-      <li><span data-en="Trade name:">الاسم التجاري:</span> <b style="font-weight:500" data-en="Al Alamiya Travel &amp; Tourism">العالمية للسفر والسياحة</b></li>
+      <li><span data-en="Registered name:">الاسم المسجّل:</span> <b style="font-weight:500" data-en="Al Alamiya Travel and Tourism Services">العالمية لخدمات السفر والسياحة</b></li>
+      <li><span data-en="Licence number:">رقم الترخيص:</span> <b style="font-weight:500" dir="ltr">470922984866</b></li>
       <li><span data-en="Headquarters:">المقر:</span> <b style="font-weight:500" data-en="Riyadh">الرياض</b></li>
       <li><span data-en="Services:">الخدمات:</span> <b style="font-weight:500" data-en="Flights, hotels, packages, visas, cars, corporate travel">طيران، فنادق، باقات، تأشيرات، سيارات، سفر الشركات</b></li>
     </ul>
@@ -622,6 +633,34 @@ section.block{padding-block:72px;scroll-margin-top:72px}
   </div>
 </section>
 
+<section class="block" id="about">
+  <div class="wrap">
+    <p class="eyebrow" data-en="About us">من نحن</p>
+    <h2 data-en="Your travel partner, from booking to return">شريكك في السفر، من الحجز إلى العودة</h2>
+    <div class="ab-top">
+      <div class="ab-text">
+        <p data-en="Al Alamiya Travel and Tourism Services is a licensed Saudi travel office specialised in travel bookings and trip organisation. We bring your flights, stay, visa and transfers together in one request, and our team stays with your trip until you are back.">العالمية لخدمات السفر والسياحة مكتب سفر سعودي مرخّص، متخصص في حجوزات السفر وتنظيم الرحلات. نجمع لك الطيران والإقامة والتأشيرة والتنقلات في طلب واحد، ويبقى فريقنا مع رحلتك حتى عودتك.</p>
+        <p data-en="Our experience covers bookings and travel arrangements across Saudi Arabia and the Gulf region, Dubai first among them, as well as destinations around the world.">خبرتنا تشمل الحجوزات وتنظيم السفر في المملكة العربية السعودية ومنطقة الخليج، وفي مقدمتها دبي، إضافة إلى وجهات حول العالم.</p>
+        <ul class="ab-where" aria-label="Where we work"><li data-en="Saudi Arabia">المملكة العربية السعودية</li><li data-en="Dubai and the UAE">دبي والإمارات</li><li data-en="Gulf countries">دول الخليج العربي</li><li data-en="International destinations">وجهات دولية</li></ul>
+      </div>
+      <aside class="ab-lic">
+        <h3 data-en="Licence details">بيانات الترخيص</h3>
+        <dl>
+          <dt data-en="Registered name">الاسم المسجّل</dt><dd>العالمية لخدمات السفر والسياحة<br><span dir="ltr" lang="en">Al Alamiya Travel and Tourism Services</span></dd>
+          <dt data-en="Licence number">رقم الترخيص</dt><dd class="num" dir="ltr">470922984866</dd>
+          <dt data-en="Bookings">الحجوزات</dt><dd><a href="/wa/" dir="ltr">+966 57 000 6347</a><br><a href="mailto:booking@stbksa.com" dir="ltr">booking@stbksa.com</a></dd>
+        </dl>
+      </aside>
+    </div>
+    <div class="ab-pillars">
+      <article><span class="ab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .7-4.4 4.200 1.200 6-5.400-3-5.400 3 1.200-6L3.400 9.300l6-.7L12 3z"/></svg></span><h3 data-en="Experience in bookings">خبرة في الحجوزات</h3><p data-en="A team experienced in flight and hotel bookings and in organising trips for individuals, families and companies.">فريق متمرّس في حجوزات الطيران والفنادق وتنظيم الرحلات للأفراد والعائلات والشركات.</p></article>
+      <article><span class="ab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg></span><h3 data-en="Saudi Arabia and the Gulf">السعودية والخليج</h3><p data-en="We arrange bookings and trips inside the Kingdom, in Dubai, the UAE and the other Gulf countries, and to other international destinations.">ننظّم الحجوزات والرحلات داخل المملكة، وفي دبي والإمارات وبقية دول الخليج، وإلى وجهات دولية أخرى.</p></article>
+      <article><span class="ab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/><circle cx="19" cy="17" r="2"/></svg></span><h3 data-en="The whole trip, organised">تنظيم كامل للرحلة</h3><p data-en="Flights, stay, visas, transfers and programme in one request, with one contact following it with you.">الطيران والإقامة والتأشيرات والتنقلات والبرنامج في طلب واحد، بمسؤول واحد يتابعه معك.</p></article>
+      <article><span class="ab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4.500 4.500L19 7"/><circle cx="12" cy="12" r="9.500"/></svg></span><h3 data-en="Clarity before you book">وضوح قبل الحجز</h3><p data-en="We show you the options, the final price and the change and cancellation terms before any confirmation, with instalments through Tabby and Tamara.">نعرض عليك الخيارات والسعر النهائي وشروط التعديل والإلغاء قبل أي تأكيد، مع التقسيط عبر تابي وتمارا.</p></article>
+    </div>
+  </div>
+</section>
+
 <section class="block" id="faq">
   <div class="wrap">
     <p class="eyebrow" data-en="FAQ">الأسئلة الشائعة</p>
@@ -629,6 +668,7 @@ section.block{padding-block:72px;scroll-margin-top:72px}
     <div class="faq">
       <details><summary data-en="How do I book?">كيف أحجز؟</summary><p data-en="Fill in the request form or message us on WhatsApp, and our team replies with the available options and the price. Once you approve, we issue the booking and send you its documents.">املأ نموذج الطلب أو راسلنا عبر واتساب، فيردّ عليك فريقنا بالخيارات المتاحة والسعر. بعد موافقتك نصدر الحجز ونرسل لك مستنداته.</p></details>
       <details><summary data-en="Is there payment on the website?">هل يوجد دفع عبر الموقع؟</summary><p data-en="No. The website only receives requests. Once you approve the offer, our team sends you the payment link or details.">لا. الموقع يستقبل الطلبات فقط. بعد موافقتك على العرض يرسل لك فريقنا رابط الدفع أو بياناته.</p></details>
+      <details><summary data-en="Is Al Alamiya licensed?">هل العالمية مرخّصة؟</summary><p data-en="Yes. Al Alamiya Travel and Tourism Services is licensed, licence number 470922984866.">نعم. العالمية لخدمات السفر والسياحة مرخّصة، ورقم الترخيص 470922984866.</p></details>
       <details><summary data-en="Which payment methods are available?">ما طرق الدفع المتاحة؟</summary><p data-en="Instalments with Tabby or Tamara, subject to the provider's approval, or full payment by mada, Visa, Mastercard or bank transfer.">التقسيط عبر تابي أو تمارا بحسب موافقة مزوّد الخدمة، أو الدفع الكامل عبر مدى أو فيزا أو ماستركارد أو التحويل البنكي.</p></details>
       <details><summary data-en="Why are prices not shown on the website?">لماذا لا تظهر الأسعار في الموقع؟</summary><p data-en="Flight and hotel prices change with the date and availability, so we send you the actual price for your dates when you ask.">أسعار الطيران والفنادق تتغيّر حسب التاريخ والتوفّر، لذلك نرسل لك السعر الفعلي لموعدك عند الطلب.</p></details>
       <details><summary data-en="Can I book a flight only or a hotel only?">هل يمكن حجز طيران فقط أو فندق فقط؟</summary><p data-en="Yes. Each service can be requested on its own or as part of a full package.">نعم، كل خدمة تُطلب منفردة أو ضمن باقة كاملة.</p></details>
@@ -888,6 +928,27 @@ body[data-view="travel"] .steps li::before{background:#C0954C;border-color:#C095
 .c7-card[href="#travel"]:hover .more,.c7-card[href="#travel"]:focus-visible .more{background:#012557;border-color:#012557;color:#fff}
 </style>
 <style id="alamiya-pages">
+.ab-top{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:36px;margin-top:22px;align-items:start}
+.ab-text p{margin:0 0 14px;font-size:18px;line-height:1.95;color:#33435E;max-width:38em}
+.ab-where{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.ab-where li{padding:8px 16px;border-radius:999px;background:var(--tint);color:#012557;font-weight:600;font-size:15px}
+.ab-lic{background:#012557;color:#fff;border-radius:18px;padding:24px;border-bottom:4px solid #C0954C}
+.ab-lic h3{margin:0 0 14px;font:800 20px var(--display);color:#fff}
+.ab-lic dl{margin:0;display:grid;gap:4px}
+.ab-lic dt{font-size:13.5px;color:#D9BE8A;margin-top:10px}
+.ab-lic dd{margin:0;font-size:16px;line-height:1.7}
+.ab-lic dd span{font-size:14px;color:#D5DDEB}
+.ab-lic dd.num{font:800 24px Montserrat,var(--body);letter-spacing:.06em;text-align:start;unicode-bidi:plaintext}
+.ab-lic a{color:#fff;text-decoration:none;border-bottom:1px solid #C0954C}
+.ab-pillars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:30px}
+.ab-pillars article{border:1px solid var(--line);border-radius:16px;padding:22px 20px;background:var(--paper)}
+.ab-ic{display:grid;place-items:center;width:46px;height:46px;border-radius:12px;background:var(--tint);color:#80601F}
+.ab-ic svg{width:24px;height:24px}
+.ab-pillars h3{margin:14px 0 6px;font:800 19px/1.4 var(--display);color:#012557}
+.ab-pillars p{margin:0;color:var(--muted);font-size:15px;line-height:1.75}
+.lic-line{display:block;margin-top:4px;font-size:13.5px;opacity:.85}
+@media (max-width:900px){.ab-top{grid-template-columns:minmax(0,1fr);gap:20px}.ab-pillars{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.ab-pillars{grid-template-columns:minmax(0,1fr);gap:10px}.ab-text p{font-size:16.5px}.ab-pillars article{display:grid;grid-template-columns:46px minmax(0,1fr);column-gap:14px;padding:16px}.ab-pillars .ab-ic{grid-row:1 / span 2}.ab-pillars h3{margin:0 0 4px;font-size:17px}}
 .pay-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}
 .pay-card{border:1px solid var(--line);border-radius:16px;padding:24px;background:var(--paper);border-top:4px solid #012557}
 .pay-card.bnpl{border-top-color:#C0954C;background:var(--tint)}
@@ -1002,12 +1063,13 @@ body[data-tsub] #tmain{display:none}
   <div class="wrap">
     
     <img class="brand" data-on="travel" src="/img/alamiya-logo-reversed.svg" alt="العالمية للسفر والسياحة" width="172" height="50">
-    <div><span data-on="travel" data-en="Al Alamiya Travel &amp; Tourism">العالمية للسفر والسياحة</span><br><span data-en="Riyadh, Saudi Arabia">الرياض، المملكة العربية السعودية</span></div>
+    <div><span data-on="travel" data-en="Al Alamiya Travel &amp; Tourism">العالمية للسفر والسياحة</span><span class="lic-line" data-on="travel"><span data-en="Licence no.">رقم الترخيص</span> <span dir="ltr">470922984866</span></span><br><span data-en="Riyadh, Saudi Arabia">الرياض، المملكة العربية السعودية</span></div>
     <nav aria-label="Footer">
       <a href="#services" data-en="Services">الخدمات</a>
       <a href="#destinations" data-en="Destinations">الوجهات</a>
       <a href="#packages" data-en="Packages">الباقات</a>
       <a href="#payment" data-en="Payment">الدفع</a>
+      <a href="#about" data-en="About us">من نحن</a>
       <a href="#faq" data-en="FAQ">الأسئلة الشائعة</a>
     </nav>
     <p class="copy" data-en="© 2026 Al Alamiya Travel &amp; Tourism. All rights reserved. Destination and illustrative photos: Unsplash.">© 2026 العالمية للسفر والسياحة. جميع الحقوق محفوظة. صور الوجهات والصور التوضيحية: Unsplash.</p>
@@ -1290,7 +1352,7 @@ var STB_CONFIG = { whatsappTravel: "966570006347", whatsappContracting: "9665700
   var D=document, body=D.body, tmain=D.getElementById("tmain");
   function en(){return D.documentElement.lang==="en"}
   /* ---- screens: each top-level block of the page belongs to one app screen ---- */
-  var MAP=[["home",[".app-home","#destinations","#packages","#payment","#steps"]],["services",["#services","#faq"]],["book",["#request"]],["mine",["#mine"]]];
+  var MAP=[["home",[".app-home","#destinations","#packages","#payment","#steps","#about"]],["services",["#services","#faq"]],["book",["#request"]],["mine",["#mine"]]];
   [].forEach.call(tmain.children,function(el){
     if(el.tagName==="STYLE"||el.tagName==="SCRIPT") return;
     var scr="none";
