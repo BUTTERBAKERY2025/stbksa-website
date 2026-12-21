@@ -828,6 +828,7 @@ var STB_CONFIG = { whatsappTravel: "966570006347", whatsappContracting: "9665700
     if(VIEWS.indexOf(id)>=0){ if(id===view&&!tsub){e.preventDefault(); window.scrollTo({top:0,behavior:"smooth"})} return; }
     e.preventDefault();
     var el=document.getElementById(id); if(!el) return;
+    if(window.onAppGo) window.onAppGo(id);
     var v=el.closest(".view");
     if(tsub&&el.closest("#tmain")){ skipTop=true; location.hash="travel"; route(); setTimeout(function(){el.scrollIntoView({behavior:"smooth",block:"start"})},60); return; }
     if(v&&v.getAttribute("data-view")!==view){ skipTop=true; location.hash=v.getAttribute("data-view"); route(); skipTop=true; }
@@ -865,6 +866,7 @@ var STB_CONFIG = { whatsappTravel: "966570006347", whatsappContracting: "9665700
       e.preventDefault();
       if(!validate()) return;
       build();
+      if(window.onTicketReady) window.onTicketReady({key:o.wakey,text:$(o.summary).textContent,url:$(o.wa).href});
       form.hidden=true; if(tabsEl) tabsEl.hidden=true; res.hidden=false;
       root.scrollIntoView({behavior:"smooth",block:"start"});
     });
@@ -893,7 +895,7 @@ var STB_CONFIG = { whatsappTravel: "966570006347", whatsappContracting: "9665700
     booking.hideError();
   }
   $$(".tab").forEach(function(b){b.addEventListener("click",function(){selectTab(b.dataset.tab)})});
-  $$("[data-go]").forEach(function(a){a.addEventListener("click",function(){booking.showForm(); selectTab(a.dataset.go)})});
+  $$("[data-go]").forEach(function(a){a.addEventListener("click",function(){if(window.onAppGo) window.onAppGo("request"); booking.showForm(); selectTab(a.dataset.go)})});
 
   $$("[data-dest]").forEach(function(b){b.addEventListener("click",function(){
     booking.showForm(); selectTab("package");
@@ -1018,6 +1020,7 @@ var STB_CONFIG = { whatsappTravel: "966570006347", whatsappContracting: "9665700
   }
   function goRequest(t,fill){
     skipTop=true; if(location.hash!=="#travel"){location.hash="travel"} route();
+    if(window.onAppGo) window.onAppGo("request");
     booking.showForm(); selectTab(t);
     if(fill) for(var k in fill){var el=document.getElementById(k); if(el) el.value=fill[k]}
     setTimeout(function(){$("#request").scrollIntoView({behavior:"smooth",block:"start"})},60);

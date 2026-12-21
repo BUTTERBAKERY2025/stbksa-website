@@ -61,22 +61,90 @@ body[data-view="home"] [data-on]:not([data-on~="home"]),body[data-view="travel"]
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 <style id="app-shell">
-.tabbar,.a2hs{display:none}
+.tabbar,.a2hs,.app-home,.app-mine{display:none}
 html{-webkit-tap-highlight-color:transparent}
 @media (max-width:720px){
   .mbar{display:none!important}
-  header.top .nav{display:none}
-  header.top .btn{display:none}
+  header.top .nav,header.top .btn{display:none}
   header.top{padding-top:env(safe-area-inset-top)}
-  body{padding-bottom:calc(68px + env(safe-area-inset-bottom));overscroll-behavior-y:none}
+  body{padding-bottom:calc(68px + env(safe-area-inset-bottom));overscroll-behavior-y:none;background:#F6F8FC}
+  /* ---- screens ---- */
+  #tmain>[data-scr]{display:none}
+  body[data-screen="home"] #tmain>[data-scr="home"],body[data-screen="services"] #tmain>[data-scr="services"],body[data-screen="book"] #tmain>[data-scr="book"],body[data-screen="mine"] #tmain>[data-scr="mine"]{display:block;animation:scrIn .22s ease both}
+  @keyframes scrIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  body[data-screen="book"] footer,body[data-screen="mine"] footer{display:none}
+  #tmain section.block{padding-block:26px;background:none}
+  #tmain section.block h2{font-size:24px;line-height:1.4}
+  #tmain section.block .intro{font-size:15.5px;line-height:1.75;margin-top:6px}
+  /* ---- app home ---- */
+  .app-home{display:block}
+  .ah-hero{position:relative;overflow:hidden;background:#012557;color:#fff;padding:22px 20px 44px;border-radius:0 0 26px 26px}
+  .ah-map{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55;pointer-events:none}
+  .ah-hi{position:relative;margin:0;color:#D9BE8A;font-size:14.5px;font-weight:500}
+  .ah-hero h2{position:relative;margin:4px 0 16px;font:800 28px/1.35 var(--display);color:#fff}
+  .ah-search{position:relative;display:flex;align-items:center;gap:10px;background:#fff;color:#4B5B78;border-radius:14px;padding:14px 16px;text-decoration:none;font-size:15px;box-shadow:0 8px 22px rgba(0,0,0,.18)}
+  .ah-search svg{width:20px;height:20px;color:#C0954C;flex:none}
+  .ah-grid{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:-26px 16px 0;padding:14px 10px;background:#fff;border-radius:18px;box-shadow:0 10px 28px rgba(1,37,87,.12)}
+  .ah-grid a{display:flex;flex-direction:column;align-items:center;gap:7px;padding:8px 4px;border-radius:14px;text-decoration:none;color:#012557;font:700 14px var(--display)}
+  .ah-grid a:active{background:#EEF2F9}
+  .ah-grid i{display:grid;place-items:center;width:50px;height:50px;border-radius:16px;background:#EEF2F9;color:#012557}
+  .ah-grid a:nth-child(even) i{background:#F7EFE0;color:#80601F}
+  .ah-grid svg{width:25px;height:25px}
+  .ah-pay{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 16px 0;padding:13px 16px;border-radius:14px;background:#012557;color:#fff;text-decoration:none;font-size:15px}
+  .ah-pay b{color:#D9BE8A}
+  .ah-pay svg{width:18px;height:18px;color:#D9BE8A;flex:none}
+  html[dir="ltr"] .ah-pay svg{transform:scaleX(-1)}
+  /* ---- swipe rows ---- */
+  #passes,.pkgs{display:flex;grid-template-columns:none;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;margin-inline:-20px;padding:4px 20px 14px;scrollbar-width:none;margin-top:16px}
+  #passes::-webkit-scrollbar,.pkgs::-webkit-scrollbar{display:none}
+  #passes>.pass,.pkgs>.pkg{flex:0 0 78%;scroll-snap-align:center;min-width:0}
+  #passes>.pass[hidden]{display:none}
+  .pass{box-shadow:0 6px 18px rgba(1,37,87,.08)}
+  #destinations .chips{flex-wrap:nowrap;overflow-x:auto;margin-inline:-20px;padding-inline:20px;scrollbar-width:none}
+  #destinations .chips::-webkit-scrollbar{display:none}
+  #destinations .chips>*{flex:none}
+  /* ---- services as list ---- */
+  .services.six{grid-template-columns:minmax(0,1fr);gap:10px;margin-top:18px}
+  .services.six .svc{display:grid;grid-template-columns:48px minmax(0,1fr);column-gap:14px;row-gap:2px;padding:14px 16px;border-top-width:1px!important;border-top-color:var(--line)!important;border-inline-start:4px solid #C0954C!important;box-shadow:0 4px 14px rgba(1,37,87,.05)}
+  .services.six .svc .pill{grid-row:1 / span 3;align-self:start}
+  .services.six .svc h3{font-size:18px}
+  .services.six .svc p{font-size:14px;line-height:1.6}
+  .services.six .svc-acts{padding-top:6px}
+  .services.six .svc-acts a{font-size:15px}
+  /* ---- payment, steps, faq ---- */
+  .pay-grid{gap:12px;margin-top:16px}
+  .pay-card{padding:18px}
+  .faq summary{font-size:16.5px;padding:14px 0}
+  /* ---- booking screen ---- */
+  body[data-screen="book"] #tmain>[data-scr="book"]{padding-top:14px}
+  #request input,#request select,#request textarea{font-size:16px;min-height:50px}
+  #request .tabs{gap:8px}
+  #request .tab{min-height:46px}
+  /* ---- my requests ---- */
+  .app-mine{display:block}
+  .mine-item{background:#fff;border:1px solid #D5DDEB;border-radius:16px;padding:16px;margin-top:12px;box-shadow:0 4px 14px rgba(1,37,87,.05)}
+  .mine-item time{display:block;font-size:12.5px;color:#80601F;font-weight:600}
+  .mine-item h3{margin:4px 0 6px;font:700 18px var(--display);color:#012557}
+  .mine-item pre{margin:0;white-space:pre-wrap;font:400 14px/1.8 var(--body);color:#4B5B78;max-height:7.2em;overflow:hidden}
+  .mine-item .row{display:flex;gap:8px;margin-top:12px}
+  .mine-item .row a{flex:1;display:grid;place-items:center;min-height:44px;border-radius:999px;background:#012557;color:#fff;text-decoration:none;font-weight:700;font-size:15px}
+  .mine-item .row button{flex:none;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid #D5DDEB;background:#fff;color:#4B5B78;font:500 14px var(--body)}
+  .mine-empty{margin-top:22px;padding:28px 18px;border:1.5px dashed #C9D3E4;border-radius:16px;text-align:center;color:#4B5B78}
+  .mine-empty p{margin:0 0 14px}
+  /* ---- detail pages ---- */
+  .td{padding-bottom:96px}
+  .td-head .row{position:fixed;inset-inline:0;bottom:calc(68px + env(safe-area-inset-bottom));z-index:38;margin:0;padding:10px 14px;background:rgba(255,255,255,.97);border-top:1px solid #D5DDEB;flex-wrap:nowrap}
+  .td-head .row .btn{flex:1;min-height:48px}
+  /* ---- tab bar ---- */
   .tabbar{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;inset-inline:0;bottom:0;z-index:40;background:#012557;padding:6px 6px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -6px 18px rgba(1,37,87,.18);border-top:2px solid #C0954C}
-  .tabbar a{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:3px;min-height:52px;color:#B9C5DA;text-decoration:none;font:500 11.5px/1.2 var(--body)}
+  .tabbar a{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:3px;min-height:52px;color:#B9C5DA;text-decoration:none;font:500 11.5px/1.2 var(--body)}
   .tabbar a svg{width:23px;height:23px}
   .tabbar a.on{color:#fff}
   .tabbar a.on svg{color:#D9BE8A}
   .tabbar a.main{color:#fff;font-weight:700}
   .tabbar a.main i{display:grid;place-items:center;width:50px;height:50px;border-radius:50%;background:#C0954C;color:#012557;margin-top:-24px;border:4px solid #012557;box-sizing:content-box}
   .tabbar a.main i svg{width:24px;height:24px;color:#012557}
+  .tabbar .badge{position:absolute;top:2px;inset-inline-start:calc(50% + 6px);min-width:17px;height:17px;padding:0 4px;border-radius:9px;background:#C0954C;color:#012557;font:700 11px/17px var(--body);text-align:center;box-sizing:border-box}
   .a2hs:not([hidden]){display:flex;align-items:center;gap:10px;position:fixed;inset-inline:10px;bottom:calc(78px + env(safe-area-inset-bottom));z-index:39;background:#fff;border:1px solid #D5DDEB;border-radius:16px;padding:10px 12px;box-shadow:0 10px 30px rgba(1,37,87,.22)}
   .a2hs img{border-radius:11px;flex:none}
   .a2hs div{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
@@ -85,14 +153,12 @@ html{-webkit-tap-highlight-color:transparent}
   .a2hs #a2hsBtn{flex:none;border:0;border-radius:999px;background:#012557;color:#fff;font:700 14px var(--body);padding:9px 16px}
   .a2hs #a2hsX{flex:none;border:0;background:none;font-size:22px;line-height:1;color:#4B5B78;padding:4px 6px}
   footer{padding-bottom:24px}
+  @media (prefers-reduced-motion:reduce){body[data-screen] #tmain>[data-scr]{animation:none!important}}
 }
-@media (display-mode:standalone){
-  header.top{position:sticky;top:0}
-  .a2hs{display:none!important}
-}
+@media (display-mode:standalone){.a2hs{display:none!important}}
 </style>
 </head>
-<body data-view="travel">
+<body data-view="travel" data-screen="home">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"></svg>
 
 <style>
@@ -222,6 +288,23 @@ form .btn{width:100%;margin-top:16px;min-height:52px;font-size:19px}
 </style>
 <div class="view" data-view="travel">
 <div id="tmain">
+<section class="app-home">
+  <div class="ah-hero">
+    <img class="ah-map" src="/img/world-map.svg" alt="" aria-hidden="true">
+    <p class="ah-hi" data-en="Welcome to Al Alamiya">أهلاً بك في العالمية</p>
+    <h2 data-en="Where would you like to travel?">إلى أين تريد السفر؟</h2>
+    <a class="ah-search" href="#request" data-go="package"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span data-en="Tell us your destination and get an offer">أخبرنا بوجهتك ونرسل لك العرض</span></a>
+  </div>
+  <div class="ah-grid">
+    <a href="#request" data-go="flight"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13l18-8-6 16-3-7-9-1z"/></svg></i><span data-en="Flights">طيران</span></a>
+    <a href="#request" data-go="hotel"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20V8l9-5 9 5v12"/><path d="M9 20v-6h6v6"/></svg></i><span data-en="Hotels">فنادق</span></a>
+    <a href="#request" data-go="package"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5 5-2z"/></svg></i><span data-en="Packages">باقات</span></a>
+    <a href="#request" data-go="visa"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M9 17h6"/></svg></i><span data-en="Visas">تأشيرات</span></a>
+    <a href="#request" data-go="car"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 16V11l2-5h10l2 5v5"/><path d="M3 16h18v3H3z"/></svg></i><span data-en="Cars">سيارات</span></a>
+    <a href="#request" data-go="group"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="9" r="3"/><circle cx="17" cy="10" r="2.5"/><path d="M2 20c0-3 3-5 6-5s6 2 6 5"/><path d="M15 15c3 0 6 1.5 6 5"/></svg></i><span data-en="Groups">مجموعات</span></a>
+  </div>
+  <a class="ah-pay" href="#payment"><span><span data-en="Pay in instalments with">قسّط رحلتك عبر</span> <b data-en="Tabby">تابي</b> <span data-en="and">و</span> <b data-en="Tamara">تمارا</b></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg></a>
+</section>
 <div class="wrap"><figure class="c7-banner top"><img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&amp;fit=crop&amp;w=1600&amp;h=620&amp;q=70" alt="طائرة فوق السحاب" loading="lazy" decoding="async" onerror="this.remove()"></figure></div>
 <section class="wrap c7-top">
   <div>
@@ -570,6 +653,15 @@ section.block{padding-block:72px;scroll-margin-top:72px}
 </style>
 
 
+<section class="block app-mine" id="mine">
+  <div class="wrap">
+    <p class="eyebrow" data-en="My requests">طلباتي</p>
+    <h2 data-en="Your previous requests">طلباتك السابقة</h2>
+    <p class="intro" data-en="Requests you prepared on this device. They are saved on your phone only, so you can send them again in one tap.">الطلبات التي جهّزتها من هذا الجهاز. تُحفظ على جوالك فقط، لتعيد إرسالها بضغطة واحدة.</p>
+    <div id="mineList"></div>
+    <div class="mine-empty" id="mineEmpty"><p data-en="No requests yet.">لا توجد طلبات بعد.</p><a class="btn" href="#request" data-en="Send your first request">أرسل أول طلب</a></div>
+  </div>
+</section>
 </div>
 <div id="tdetail" hidden></div>
 </div>
@@ -893,11 +985,11 @@ body[data-tsub] #tmain{display:none}
 
 
 <nav class="tabbar" aria-label="App">
-  <a href="#travel" data-tab-id="top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg><span data-en="Home">الرئيسية</span></a>
-  <a href="#services" data-tab-id="services"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg><span data-en="Services">الخدمات</span></a>
-  <a class="main" href="#request" data-tab-id="request"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13l18-8-6 16-3-7-9-1z"/></svg></i><span data-en="Book">احجز</span></a>
-  <a href="#destinations" data-tab-id="destinations"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-en="Destinations">الوجهات</span></a>
-  <a href="/wa/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.800L3 21l1.300-4.300A9 9 0 1 1 21 12z"/><path d="M9 10c0 3 2 5 5 5"/></svg><span data-en="WhatsApp">واتساب</span></a>
+  <a href="#travel" data-screen="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg><span data-en="Home">الرئيسية</span></a>
+  <a href="#services" data-screen="services"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg><span data-en="Services">الخدمات</span></a>
+  <a class="main" href="#request" data-screen="book"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13l18-8-6 16-3-7-9-1z"/></svg></i><span data-en="Book">احجز</span></a>
+  <a href="#mine" data-screen="mine"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h10a2 2 0 0 1 2 2v16l-3-2-2 2-2-2-2 2-2-2-3 2V5a2 2 0 0 1 2-2z"/><path d="M9 8h6M9 12h6"/></svg><span data-en="My requests">طلباتي</span><b class="badge" id="mineBadge" hidden></b></a>
+  <a href="/wa/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.3A9 9 0 1 1 21 12z"/><path d="M9 10c0 3 2 5 5 5"/></svg><span data-en="WhatsApp">واتساب</span></a>
 </nav>
 <div class="a2hs" id="a2hs" hidden>
   <img src="/img/app-192.png" alt="" width="44" height="44">
@@ -979,6 +1071,7 @@ var STB_CONFIG = { whatsappTravel: "966570006347", whatsappContracting: "9665700
     if(VIEWS.indexOf(id)>=0){ if(id===view&&!tsub){e.preventDefault(); window.scrollTo({top:0,behavior:"smooth"})} return; }
     e.preventDefault();
     var el=document.getElementById(id); if(!el) return;
+    if(window.onAppGo) window.onAppGo(id);
     var v=el.closest(".view");
     if(tsub&&el.closest("#tmain")){ skipTop=true; location.hash="travel"; route(); setTimeout(function(){el.scrollIntoView({behavior:"smooth",block:"start"})},60); return; }
     if(v&&v.getAttribute("data-view")!==view){ skipTop=true; location.hash=v.getAttribute("data-view"); route(); skipTop=true; }
@@ -1016,6 +1109,7 @@ var STB_CONFIG = { whatsappTravel: "966570006347", whatsappContracting: "9665700
       e.preventDefault();
       if(!validate()) return;
       build();
+      if(window.onTicketReady) window.onTicketReady({key:o.wakey,text:$(o.summary).textContent,url:$(o.wa).href});
       form.hidden=true; if(tabsEl) tabsEl.hidden=true; res.hidden=false;
       root.scrollIntoView({behavior:"smooth",block:"start"});
     });
@@ -1044,7 +1138,7 @@ var STB_CONFIG = { whatsappTravel: "966570006347", whatsappContracting: "9665700
     booking.hideError();
   }
   $$(".tab").forEach(function(b){b.addEventListener("click",function(){selectTab(b.dataset.tab)})});
-  $$("[data-go]").forEach(function(a){a.addEventListener("click",function(){booking.showForm(); selectTab(a.dataset.go)})});
+  $$("[data-go]").forEach(function(a){a.addEventListener("click",function(){if(window.onAppGo) window.onAppGo("request"); booking.showForm(); selectTab(a.dataset.go)})});
 
   $$("[data-dest]").forEach(function(b){b.addEventListener("click",function(){
     booking.showForm(); selectTab("package");
@@ -1169,6 +1263,7 @@ var STB_CONFIG = { whatsappTravel: "966570006347", whatsappContracting: "9665700
   }
   function goRequest(t,fill){
     skipTop=true; if(location.hash!=="#travel"){location.hash="travel"} route();
+    if(window.onAppGo) window.onAppGo("request");
     booking.showForm(); selectTab(t);
     if(fill) for(var k in fill){var el=document.getElementById(k); if(el) el.value=fill[k]}
     setTimeout(function(){$("#request").scrollIntoView({behavior:"smooth",block:"start"})},60);
@@ -1192,32 +1287,67 @@ var STB_CONFIG = { whatsappTravel: "966570006347", whatsappContracting: "9665700
 <script>
 (function(){
   if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/travel/sw.js",{scope:"/travel/"}).catch(function(){})})}
-  var tabs=[].slice.call(document.querySelectorAll(".tabbar a[data-tab-id]"));
-  function mark(id){tabs.forEach(function(a){a.classList.toggle("on",a.getAttribute("data-tab-id")===id)})}
-  mark("top");
-  if("IntersectionObserver" in window){
-    var vis={};
-    var io=new IntersectionObserver(function(es){
-      es.forEach(function(e){vis[e.target.id]=e.isIntersecting});
-      if(document.body.hasAttribute("data-tsub")){mark(null);return}
-      mark(vis.request?"request":vis.destinations||vis.packages?"destinations":vis.services?"services":(window.scrollY<400?"top":null));
-    },{rootMargin:"-35% 0px -45% 0px"});
-    ["request","services","destinations","packages"].forEach(function(id){var e=document.getElementById(id); if(e) io.observe(e)});
+  var D=document, body=D.body, tmain=D.getElementById("tmain");
+  function en(){return D.documentElement.lang==="en"}
+  /* ---- screens: each top-level block of the page belongs to one app screen ---- */
+  var MAP=[["home",[".app-home","#destinations","#packages","#payment","#steps"]],["services",["#services","#faq"]],["book",["#request"]],["mine",["#mine"]]];
+  [].forEach.call(tmain.children,function(el){
+    if(el.tagName==="STYLE"||el.tagName==="SCRIPT") return;
+    var scr="none";
+    MAP.forEach(function(m){m[1].forEach(function(sel){ if(el.matches(sel)||el.querySelector(sel)) scr=m[0] })});
+    el.setAttribute("data-scr",scr);
+  });
+  var tabs=[].slice.call(D.querySelectorAll(".tabbar a[data-screen]"));
+  function setScreen(name,top){
+    if(!name||name==="none") return;
+    body.setAttribute("data-screen",name);
+    tabs.forEach(function(a){a.classList.toggle("on",a.getAttribute("data-screen")===name)});
+    if(top) window.scrollTo(0,0);
   }
-  var box=document.getElementById("a2hs"), btn=document.getElementById("a2hsBtn"), txt=document.getElementById("a2hsText"), dp=null;
+  function screenOf(id){
+    var el=id&&D.getElementById(id); if(!el||!tmain.contains(el)) return null;
+    while(el.parentNode!==tmain) el=el.parentNode;
+    return el.getAttribute("data-scr");
+  }
+  window.onAppGo=function(id){var s=screenOf(id); if(s&&s!==body.getAttribute("data-screen")) setScreen(s,false)};
+  tabs.forEach(function(a){a.addEventListener("click",function(){setScreen(a.getAttribute("data-screen"),true)},true)});
+  setScreen(screenOf(location.hash.replace("#",""))||"home",false);
+  
+  /* ---- my requests (saved on this device only) ---- */
+  var KEY="alamiya-requests", list=D.getElementById("mineList"), empty=D.getElementById("mineEmpty"), badge=D.getElementById("mineBadge");
+  function load(){try{return JSON.parse(localStorage.getItem(KEY)||"[]")}catch(e){return []}}
+  function save(a){try{localStorage.setItem(KEY,JSON.stringify(a.slice(0,20)))}catch(e){}}
+  function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+  function render(){
+    var a=load(); empty.hidden=a.length>0; badge.hidden=!a.length; badge.textContent=a.length;
+    list.innerHTML=a.map(function(r,i){
+      var lines=r.text.split("\n"), d=new Date(r.t);
+      var when=d.toLocaleDateString(en()?"en-GB":"ar-SA-u-nu-latn-ca-gregory",{day:"numeric",month:"long",year:"numeric"});
+      return '<article class="mine-item"><time>'+esc(when)+'</time><h3>'+esc(lines[1]||lines[0])+'</h3><pre dir="auto">'+esc(lines.slice(2).join("\n"))+'</pre><div class="row"><a href="'+esc(r.url)+'" target="_blank" rel="noopener">'+(en()?"Send on WhatsApp":"إرسال عبر واتساب")+'</a><button type="button" data-del="'+i+'">'+(en()?"Delete":"حذف")+'</button></div></article>';
+    }).join("");
+  }
+  window.onTicketReady=function(r){
+    if(r.key!=="whatsappTravel") return;
+    var a=load(); if(a[0]&&a[0].text===r.text) return;
+    a.unshift({t:Date.now(),text:r.text,url:r.url}); save(a); render();
+  };
+  list.addEventListener("click",function(e){var b=e.target.closest("[data-del]"); if(!b) return; var a=load(); a.splice(+b.getAttribute("data-del"),1); save(a); render()});
+  var lb=D.getElementById("langBtn"); if(lb) lb.addEventListener("click",function(){setTimeout(render,0)});
+  render();
+  /* ---- install hint ---- */
+  var box=D.getElementById("a2hs"), btn=D.getElementById("a2hsBtn"), txt=D.getElementById("a2hsText"), dp=null;
   var standalone=(window.matchMedia&&matchMedia("(display-mode: standalone)").matches)||navigator.standalone===true;
   var dismissed=false; try{dismissed=localStorage.getItem("alamiya-a2hs")==="x"}catch(e){}
   function hide(){box.hidden=true; try{localStorage.setItem("alamiya-a2hs","x")}catch(e){}}
-  document.getElementById("a2hsX").addEventListener("click",hide);
+  D.getElementById("a2hsX").addEventListener("click",hide);
   window.addEventListener("beforeinstallprompt",function(e){e.preventDefault(); dp=e; if(!standalone&&!dismissed) box.hidden=false});
   window.addEventListener("appinstalled",hide);
   btn.addEventListener("click",function(){ if(dp){dp.prompt(); dp.userChoice.then(hide,hide); dp=null} else hide() });
   var ios=/iphone|ipad|ipod/i.test(navigator.userAgent)&&!window.MSStream;
   if(ios&&!standalone&&!dismissed){
-    var en=document.documentElement.lang==="en";
     var ar="اضغط زر المشاركة ثم «إضافة إلى الشاشة الرئيسية».", eng="Tap Share, then “Add to Home Screen”.";
-    txt.dataset.ar=ar; txt.dataset.en=eng; txt.textContent=en?eng:ar;
-    btn.textContent=en?"OK":"تم"; btn.dataset.ar="تم"; btn.dataset.en="OK";
+    txt.removeAttribute("data-en"); btn.removeAttribute("data-en");
+    txt.textContent=en()?eng:ar; btn.textContent=en()?"OK":"تم";
     setTimeout(function(){box.hidden=false},2500);
   }
 })();
