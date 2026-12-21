@@ -519,12 +519,12 @@ section.block{padding-block:72px;scroll-margin-top:72px}
     <div class="pay-grid">
       <div class="pay-card bnpl">
         <h3 data-en="Pay in instalments">الدفع بالتقسيط</h3>
-        <ul class="pay-list"><li><b data-en="Tabby">تابي</b><span dir="ltr">Tabby</span></li><li><b data-en="Tamara">تمارا</b><span dir="ltr">Tamara</span></li></ul>
+        <ul class="pay-list"><li><svg class="pi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v9l6.500 6"/><path d="M12 12H3"/></svg><b data-en="Tabby">تابي</b><span dir="ltr">Tabby</span></li><li><svg class="pi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v9l6.500 6"/><path d="M12 12H3"/></svg><b data-en="Tamara">تمارا</b><span dir="ltr">Tamara</span></li></ul>
         <p data-en="Instalment plans are subject to the provider's approval and terms.">خطط التقسيط تخضع لموافقة مزوّد الخدمة وشروطه.</p>
       </div>
       <div class="pay-card">
         <h3 data-en="Pay in full">الدفع الكامل</h3>
-        <ul class="pay-list"><li><b data-en="mada">مدى</b></li><li><b data-en="Visa">فيزا</b></li><li><b data-en="Mastercard">ماستركارد</b></li><li><b data-en="Bank transfer">تحويل بنكي</b></li></ul>
+        <ul class="pay-list"><li><svg class="pi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19"/><path d="M6 15h4"/></svg><b data-en="mada">مدى</b></li><li><svg class="pi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19"/><path d="M6 15h4"/></svg><b data-en="Visa">فيزا</b></li><li><svg class="pi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19"/><path d="M6 15h4"/></svg><b data-en="Mastercard">ماستركارد</b></li><li><svg class="pi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l9-6 9 6"/><path d="M5 10v8M9.500 10v8M14.500 10v8M19 10v8"/><path d="M3 20h18"/></svg><b data-en="Bank transfer">تحويل بنكي</b></li></ul>
         <p data-en="No payment is taken on the website. The price is confirmed with you before any booking.">لا يُؤخذ أي دفع عبر الموقع، ويُؤكَّد السعر معك قبل أي حجز.</p>
       </div>
     </div>
@@ -1050,7 +1050,8 @@ body[data-view="travel"] .steps li::before{background:#C0954C;border-color:#C095
 .pay-card.bnpl{border-top-color:#C0954C;background:var(--tint)}
 .pay-card h3{font:800 22px/1.4 var(--display);color:#012557;margin:0 0 14px}
 .pay-list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
-.pay-list li{display:flex;align-items:baseline;gap:8px;padding:10px 18px;border-radius:12px;background:#fff;border:1px solid var(--line)}
+.pay-list .pi{width:22px;height:22px;color:#C0954C;flex:none}
+.pay-list li{display:flex;align-items:center;gap:9px;padding:10px 18px;border-radius:12px;background:#fff;border:1px solid var(--line)}
 .pay-list b{font:700 17px var(--display);color:#012557}
 .pay-list span{font:600 13px var(--body);color:#80601F;letter-spacing:.04em}
 .pay-card p{margin:14px 0 0;color:var(--muted);font-size:14.5px;line-height:1.7}
