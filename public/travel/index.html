@@ -980,6 +980,15 @@ body[data-tsub] #tmain{display:none}
 
 
 <style id="app-shell">
+/* ---- the "A" brand mark, used across the Al Alamiya site ---- */
+header.top .lockup::before{content:"";flex:none;width:40px;height:40px;border-radius:11px;background:#012557 url(/img/app-192.png) center/cover;margin-inline-end:10px}
+#tmain .eyebrow::before,#tdetail .eyebrow::before{content:"";display:inline-block;width:18px;height:18px;border-radius:5px;background:url(/img/app-192.png) center/cover;margin-inline-end:8px;vertical-align:-3px}
+#corporate .eyebrow::before{box-shadow:0 0 0 1px rgba(217,190,138,.7)}
+.ab-lic{position:relative}
+.ab-lic::after{content:"";position:absolute;top:20px;inset-inline-end:20px;width:46px;height:46px;border-radius:13px;background:url(/img/app-192.png) center/cover;box-shadow:0 0 0 1.5px rgba(217,190,138,.7)}
+footer .a-mark{width:52px;height:52px;border-radius:14px;box-shadow:0 0 0 1.5px rgba(217,190,138,.7);display:block}
+.ah-a{position:relative;width:46px;height:46px;border-radius:13px;box-shadow:0 0 0 1.5px rgba(217,190,138,.7);display:block;margin-bottom:12px}
+@media (max-width:720px){header.top .lockup::before{width:36px;height:36px;border-radius:10px;margin-inline-end:8px}}
 .tabbar,.a2hs,.app-home,.app-mine{display:none}
 html{-webkit-tap-highlight-color:transparent}
 @media (max-width:720px){
@@ -1104,6 +1113,7 @@ html{-webkit-tap-highlight-color:transparent}
 <footer data-on="travel contracting">
   <div class="wrap">
     
+    <img class="a-mark" src="/img/app-192.png" alt="" width="52" height="52">
     <img class="brand" data-on="travel" src="/img/alamiya-logo-reversed.svg" alt="العالمية للسفر والسياحة" width="172" height="50">
     <div><span data-on="travel" data-en="Al Alamiya Travel &amp; Tourism">العالمية للسفر والسياحة</span><span class="lic-line" data-on="travel"><span data-en="Licence no.">رقم الترخيص</span> <span dir="ltr">470922984866</span></span><br><span data-en="Saudi Arabia">المملكة العربية السعودية</span></div>
     <nav aria-label="Footer">
