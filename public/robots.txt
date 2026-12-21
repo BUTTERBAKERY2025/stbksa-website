@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /wa/
+
+Sitemap: https://www.stbksa.com/sitemap.xml

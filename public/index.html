@@ -4,8 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>مجموعة STB</title>
-<meta name="claude:search" content="موقع شركة STB. الصفحة الأولى تعرّف بالشركة وتقود إلى قسمين: المقاولات والإنشاءات مع نموذج طلب عرض سعر، والسفر والسياحة STB World مع نموذج طلب حجز طيران وفنادق وباقات وتأشيرات يُرسل عبر واتساب. ثنائي اللغة عربي وإنجليزي بألوان الشعار. Company website with contracting and travel sections.">
+<meta name="claude:search" content="موقع شركة STB. الصفحة الأولى تقود إلى قسمين: STB للمقاولات والإنشاءات والبنية التحتية مع نموذج طلب عرض سعر، والعالمية للسفر والسياحة (Al Alamiya) مع صفحات الخدمات والوجهات والباقات ونموذج طلب حجز يُرسل عبر واتساب. ثنائي اللغة عربي وإنجليزي.">
 <meta name="description" content="شركة STB: المقاولات والإنشاءات والبنية التحتية باسم STB، والسفر والسياحة باسم العالمية للسفر والسياحة. اطلب عرض سعر لمشروعك أو أرسل طلب حجز رحلتك.">
+<link rel="canonical" href="https://www.stbksa.com/">
+<meta name="theme-color" content="#0B1A2B">
+<link rel="icon" type="image/png" sizes="48x48" href="img/icon-stb-48.png" id="favicon">
+<link rel="apple-touch-icon" href="img/icon-stb.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="STB">
+<meta property="og:locale" content="ar_SA">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:url" content="https://www.stbksa.com/">
+<meta property="og:title" content="STB · المقاولات والإنشاءات | العالمية للسفر والسياحة">
+<meta property="og:description" content="المقاولات والإنشاءات والبنية التحتية باسم STB، والسفر والسياحة باسم العالمية للسفر والسياحة.">
+<meta property="og:image" content="https://www.stbksa.com/img/og-stb.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.stbksa.com/#stb", "name": "STB", "alternateName": "STB للمقاولات والإنشاءات", "url": "https://www.stbksa.com/", "logo": "https://www.stbksa.com/img/stb-logo.png", "contactPoint": {"@type": "ContactPoint", "telephone": "+966570005916", "contactType": "sales", "areaServed": "SA", "availableLanguage": ["ar", "en"]}}, {"@type": "TravelAgency", "@id": "https://www.stbksa.com/#alamiya", "name": "Al Alamiya Travel & Tourism", "alternateName": "العالمية للسفر والسياحة", "url": "https://www.stbksa.com/travel/", "image": "https://www.stbksa.com/img/og-alamiya.png", "telephone": "+966570006347", "email": "booking@stbksa.com", "address": {"@type": "PostalAddress", "addressCountry": "SA"}, "parentOrganization": {"@id": "https://www.stbksa.com/#stb"}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&family=Baloo+Bhaijaan+2:wght@500;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
@@ -234,6 +250,7 @@ form .btn{width:100%;margin-top:16px;min-height:52px;font-size:19px}
         <li><i style="background:#C0954C"></i><span data-en="Car rental &amp; airport transfers">تأجير سيارات وتوصيل مطار</span></li>
         <li><i style="background:#012557"></i><span data-en="Corporate &amp; group travel">سفر الشركات والمجموعات</span></li>
       </ul>
+      <a class="hero-pay" href="#payment"><span data-en="Pay in instalments with">قسّط رحلتك عبر</span> <b data-en="Tabby">تابي</b> <span data-en="and">و</span> <b data-en="Tamara">تمارا</b></a>
   </div>
   <div class="c7-about">
     <h2 data-en="About the sector">نبذة عن القطاع</h2>
@@ -324,7 +341,7 @@ form .btn{width:100%;margin-top:16px;min-height:52px;font-size:19px}
         </div>
         <div class="error" id="formError" role="alert" hidden></div>
         <button class="btn" type="submit" data-en="Prepare my request">جهّز طلبي</button>
-        <p class="fine" data-en="No payment on the website. Our team confirms the price with you before any booking.">لا يوجد دفع عبر الموقع. يؤكد فريقنا السعر معك قبل أي حجز.</p>
+        <p class="fine" data-en="No payment on the website. Our team confirms the price with you before any booking. Instalments are available with Tabby and Tamara.">لا يوجد دفع عبر الموقع. يؤكد فريقنا السعر معك قبل أي حجز. التقسيط متاح عبر تابي وتمارا.</p>
         <p class="fine"><span data-en="Bookings WhatsApp:">واتساب الحجوزات:</span> <a href="https://wa.me/966570006347" target="_blank" rel="noopener" dir="ltr" style="font-weight:600;color:var(--sky-deep)">+966 57 000 6347</a></p>
       </form>
 
@@ -452,44 +469,64 @@ section.block{padding-block:72px;scroll-margin-top:72px}
         <p class="dur" data-en="3 days · 2 nights">3 أيام · ليلتان</p>
         <h3 data-en="AlUla">العلا</h3>
         <ul><li data-en="Flights from Riyadh">طيران من الرياض</li><li data-en="Hotel or camp stay">إقامة في فندق أو مخيم</li><li data-en="Hegra and Old Town tour">جولة الحِجر والبلدة القديمة</li><li data-en="Transfers">التنقلات</li></ul>
-        <p class="price" data-en="Price on request">السعر حسب الطلب</p>
+        <p class="price" data-en="Price on request · instalments with Tabby and Tamara">السعر حسب الطلب · التقسيط عبر تابي وتمارا</p>
         <div class="acts"><button type="button" data-pkg="3" data-en="Request this package">اطلب الباقة</button><a href="#travel/d/alula" data-en="About the destination">عن الوجهة</a></div>
       </article>
       <article class="pkg">
         <p class="dur" data-en="4 days · 3 nights">4 أيام · 3 ليالٍ</p>
         <h3 data-en="Abha and Al Soudah">أبها والسودة</h3>
         <ul><li data-en="Flights from Riyadh">طيران من الرياض</li><li data-en="Hotel stay">إقامة فندقية</li><li data-en="Al Soudah and Rijal Almaa tour">جولة السودة ورجال ألمع</li><li data-en="Car with a driver">سيارة بسائق</li></ul>
-        <p class="price" data-en="Price on request">السعر حسب الطلب</p>
+        <p class="price" data-en="Price on request · instalments with Tabby and Tamara">السعر حسب الطلب · التقسيط عبر تابي وتمارا</p>
         <div class="acts"><button type="button" data-pkg="4" data-en="Request this package">اطلب الباقة</button><a href="#travel/d/abha" data-en="About the destination">عن الوجهة</a></div>
       </article>
       <article class="pkg">
         <p class="dur" data-en="5 days · 4 nights">5 أيام · 4 ليالٍ</p>
         <h3 data-en="Istanbul">إسطنبول</h3>
         <ul><li data-en="Flights from Riyadh">طيران من الرياض</li><li data-en="Hotel stay with breakfast">إقامة فندقية مع الإفطار</li><li data-en="Airport pick-up and drop-off">استقبال وتوصيل المطار</li><li data-en="Bosphorus cruise">جولة بحرية في البوسفور</li></ul>
-        <p class="price" data-en="Price on request">السعر حسب الطلب</p>
+        <p class="price" data-en="Price on request · instalments with Tabby and Tamara">السعر حسب الطلب · التقسيط عبر تابي وتمارا</p>
         <div class="acts"><button type="button" data-pkg="5" data-en="Request this package">اطلب الباقة</button><a href="#travel/d/istanbul" data-en="About the destination">عن الوجهة</a></div>
       </article>
       <article class="pkg">
         <p class="dur" data-en="4 days · 3 nights">4 أيام · 3 ليالٍ</p>
         <h3 data-en="Cairo">القاهرة</h3>
         <ul><li data-en="Flights from Riyadh">طيران من الرياض</li><li data-en="Hotel stay with breakfast">إقامة فندقية مع الإفطار</li><li data-en="Airport pick-up and drop-off">استقبال وتوصيل المطار</li><li data-en="Pyramids and museum tour">جولة الأهرامات والمتحف</li></ul>
-        <p class="price" data-en="Price on request">السعر حسب الطلب</p>
+        <p class="price" data-en="Price on request · instalments with Tabby and Tamara">السعر حسب الطلب · التقسيط عبر تابي وتمارا</p>
         <div class="acts"><button type="button" data-pkg="4" data-en="Request this package">اطلب الباقة</button><a href="#travel/d/cairo" data-en="About the destination">عن الوجهة</a></div>
       </article>
       <article class="pkg">
         <p class="dur" data-en="6 days · 5 nights">6 أيام · 5 ليالٍ</p>
         <h3 data-en="Georgia">جورجيا</h3>
         <ul><li data-en="Flights from Riyadh">طيران من الرياض</li><li data-en="Stay in Tbilisi and the mountains">إقامة في تبليسي والجبال</li><li data-en="Private car with a driver">سيارة بسائق خاص</li><li data-en="Daily tours">جولات يومية</li></ul>
-        <p class="price" data-en="Price on request">السعر حسب الطلب</p>
+        <p class="price" data-en="Price on request · instalments with Tabby and Tamara">السعر حسب الطلب · التقسيط عبر تابي وتمارا</p>
         <div class="acts"><button type="button" data-pkg="6" data-en="Request this package">اطلب الباقة</button><a href="#travel/d/tbilisi" data-en="About the destination">عن الوجهة</a></div>
       </article>
       <article class="pkg">
         <p class="dur" data-en="5 days · 4 nights">5 أيام · 4 ليالٍ</p>
         <h3 data-en="Maldives">المالديف</h3>
         <ul><li data-en="Flights from Riyadh">طيران من الرياض</li><li data-en="Resort stay">إقامة في منتجع</li><li data-en="Transfer to the island">النقل إلى الجزيرة</li><li data-en="Meal plan options">خيارات الوجبات</li></ul>
-        <p class="price" data-en="Price on request">السعر حسب الطلب</p>
+        <p class="price" data-en="Price on request · instalments with Tabby and Tamara">السعر حسب الطلب · التقسيط عبر تابي وتمارا</p>
         <div class="acts"><button type="button" data-pkg="5" data-en="Request this package">اطلب الباقة</button><a href="#travel/d/maldives" data-en="About the destination">عن الوجهة</a></div>
       </article>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="payment">
+  <div class="wrap">
+    <p class="eyebrow" data-en="Payment">الدفع</p>
+    <h2 data-en="Pay the way that suits you">ادفع بالطريقة التي تناسبك</h2>
+    <p class="intro" data-en="Split the cost of your trip with Tabby or Tamara, or pay in full by card or bank transfer. Our team sends you the payment link or details once you approve the offer.">قسّم قيمة رحلتك عبر تابي أو تمارا، أو ادفع كاملاً بالبطاقة أو التحويل البنكي. يرسل لك فريقنا رابط الدفع أو بياناته بعد موافقتك على العرض.</p>
+    <div class="pay-grid">
+      <div class="pay-card bnpl">
+        <h3 data-en="Pay in instalments">الدفع بالتقسيط</h3>
+        <ul class="pay-list"><li><b data-en="Tabby">تابي</b><span dir="ltr">Tabby</span></li><li><b data-en="Tamara">تمارا</b><span dir="ltr">Tamara</span></li></ul>
+        <p data-en="Instalment plans are subject to the provider's approval and terms.">خطط التقسيط تخضع لموافقة مزوّد الخدمة وشروطه.</p>
+      </div>
+      <div class="pay-card">
+        <h3 data-en="Pay in full">الدفع الكامل</h3>
+        <ul class="pay-list"><li><b data-en="mada">مدى</b></li><li><b data-en="Visa">فيزا</b></li><li><b data-en="Mastercard">ماستركارد</b></li><li><b data-en="Bank transfer">تحويل بنكي</b></li></ul>
+        <p data-en="No payment is taken on the website. The price is confirmed with you before any booking.">لا يُؤخذ أي دفع عبر الموقع، ويُؤكَّد السعر معك قبل أي حجز.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -523,7 +560,8 @@ section.block{padding-block:72px;scroll-margin-top:72px}
     <h2 data-en="Before you ask">قبل أن تسأل</h2>
     <div class="faq">
       <details><summary data-en="How do I book?">كيف أحجز؟</summary><p data-en="Fill in the request form or message us on WhatsApp, and our team replies with the available options and the price. Once you approve, we issue the booking and send you its documents.">املأ نموذج الطلب أو راسلنا عبر واتساب، فيردّ عليك فريقنا بالخيارات المتاحة والسعر. بعد موافقتك نصدر الحجز ونرسل لك مستنداته.</p></details>
-      <details><summary data-en="Is there payment on the website?">هل يوجد دفع عبر الموقع؟</summary><p data-en="No. The website only receives requests; our team gives you the final price and the available payment methods before any booking is confirmed.">لا. الموقع يستقبل الطلبات فقط، ويوضّح لك فريقنا السعر النهائي وطرق الدفع المتاحة قبل تأكيد أي حجز.</p></details>
+      <details><summary data-en="Is there payment on the website?">هل يوجد دفع عبر الموقع؟</summary><p data-en="No. The website only receives requests. Once you approve the offer, our team sends you the payment link or details.">لا. الموقع يستقبل الطلبات فقط. بعد موافقتك على العرض يرسل لك فريقنا رابط الدفع أو بياناته.</p></details>
+      <details><summary data-en="Which payment methods are available?">ما طرق الدفع المتاحة؟</summary><p data-en="Instalments with Tabby or Tamara, subject to the provider's approval, or full payment by mada, Visa, Mastercard or bank transfer.">التقسيط عبر تابي أو تمارا بحسب موافقة مزوّد الخدمة، أو الدفع الكامل عبر مدى أو فيزا أو ماستركارد أو التحويل البنكي.</p></details>
       <details><summary data-en="Why are prices not shown on the website?">لماذا لا تظهر الأسعار في الموقع؟</summary><p data-en="Flight and hotel prices change with the date and availability, so we send you the actual price for your dates when you ask.">أسعار الطيران والفنادق تتغيّر حسب التاريخ والتوفّر، لذلك نرسل لك السعر الفعلي لموعدك عند الطلب.</p></details>
       <details><summary data-en="Can I book a flight only or a hotel only?">هل يمكن حجز طيران فقط أو فندق فقط؟</summary><p data-en="Yes. Each service can be requested on its own or as part of a full package.">نعم، كل خدمة تُطلب منفردة أو ضمن باقة كاملة.</p></details>
       <details><summary data-en="Can I change or cancel a booking?">هل يمكن تعديل الحجز أو إلغاؤه؟</summary><p data-en="Changes and cancellations follow the terms of the airline or the hotel, and we explain them to you before you confirm.">يخضع التعديل والإلغاء لشروط شركة الطيران أو الفندق، ونوضّحها لك قبل التأكيد.</p></details>
@@ -1007,6 +1045,18 @@ body[data-view="travel"] .steps li::before{background:#C0954C;border-color:#C095
 .c7-card[href="#travel"]:hover .more,.c7-card[href="#travel"]:focus-visible .more{background:#012557;border-color:#012557;color:#fff}
 </style>
 <style id="alamiya-pages">
+.pay-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}
+.pay-card{border:1px solid var(--line);border-radius:16px;padding:24px;background:var(--paper);border-top:4px solid #012557}
+.pay-card.bnpl{border-top-color:#C0954C;background:var(--tint)}
+.pay-card h3{font:800 22px/1.4 var(--display);color:#012557;margin:0 0 14px}
+.pay-list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.pay-list li{display:flex;align-items:baseline;gap:8px;padding:10px 18px;border-radius:12px;background:#fff;border:1px solid var(--line)}
+.pay-list b{font:700 17px var(--display);color:#012557}
+.pay-list span{font:600 13px var(--body);color:#80601F;letter-spacing:.04em}
+.pay-card p{margin:14px 0 0;color:var(--muted);font-size:14.5px;line-height:1.7}
+.hero-pay{margin-top:14px;display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px;padding:8px 16px;border-radius:999px;background:#012557;color:#fff;font-size:15px;text-decoration:none}
+.hero-pay b{color:#D9BE8A;font-weight:700}
+@media (max-width:700px){.pay-grid{grid-template-columns:minmax(0,1fr)}}
 body[data-tsub] #tmain{display:none}
 #request .tabs{grid-template-columns:repeat(6,minmax(0,1fr))}
 @media (max-width:620px){#request .tabs{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -1113,6 +1163,9 @@ var STB_CONFIG = { whatsappTravel: "966570006347", whatsappContracting: "9665700
   var lang="ar", tab="flight", view="home", skipTop=false, tickets=[];
   var VIEWS=["home","contracting","travel"];
   var TITLES={home:["مجموعة STB","STB Group"],contracting:["STB للمقاولات والإنشاءات","STB Contracting & Construction"],travel:["العالمية للسفر والسياحة","Al Alamiya Travel & Tourism"]};
+  var DESCS={home:["شركة STB: المقاولات والإنشاءات والبنية التحتية باسم STB، والسفر والسياحة باسم العالمية للسفر والسياحة.","STB: contracting, construction and infrastructure as STB, and travel and tourism as Al Alamiya Travel & Tourism."],
+    contracting:["STB للمقاولات والإنشاءات: الأعمال الإنشائية، البنية التحتية لشبكات الاتصالات والمياه والصرف الصحي، التشطيب والصيانة. اطلب عرض سعر.","STB Contracting & Construction: construction works, telecom, water and sewage infrastructure, finishing and maintenance. Request a quotation."],
+    travel:["العالمية للسفر والسياحة: طيران، فنادق، باقات سياحية، تأشيرات سياحية وشنغن، تأجير سيارات وسفر الشركات. الدفع متاح بالتقسيط عبر تابي وتمارا.","Al Alamiya Travel & Tourism: flights, hotels, holiday packages, tourist and Schengen visas, car rental and corporate travel. Pay in instalments with Tabby and Tamara."]};
   function T(ar,en){return lang==="ar"?ar:en}
 
   function setLang(l){
@@ -1122,6 +1175,7 @@ var STB_CONFIG = { whatsappTravel: "966570006347", whatsappContracting: "9665700
     $$("[data-en-ph]").forEach(function(el){ if(el.dataset.arPh===undefined) el.dataset.arPh=el.placeholder; el.placeholder=l==="ar"?el.dataset.arPh:el.dataset.enPh; });
     var b=$("#langBtn"); b.textContent=l==="ar"?"EN":"ع"; b.setAttribute("aria-label",l==="ar"?"English":"العربية");
     document.title=TITLES[view][l==="ar"?0:1];
+    var md=document.querySelector('meta[name="description"]'); if(md) md.setAttribute("content",DESCS[view][l==="ar"?0:1]);
     try{localStorage.setItem("stb-lang",l)}catch(e){}
     tickets.forEach(function(t){t.rebuild()});
     if(tsub) renderDetail();
@@ -1140,6 +1194,9 @@ var STB_CONFIG = { whatsappTravel: "966570006347", whatsappContracting: "9665700
     $$(".view").forEach(function(v){v.hidden=v.getAttribute("data-view")!==view});
     $$(".nav a").forEach(function(a){ if(a.getAttribute("href")==="#"+view) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); });
     document.title=TITLES[view][lang==="ar"?0:1];
+    var md=document.querySelector('meta[name="description"]'); if(md) md.setAttribute("content",DESCS[view][lang==="ar"?0:1]);
+    var fi=document.getElementById("favicon"); if(fi) fi.href=view==="travel"?"img/icon-alamiya-48.png":"img/icon-stb-48.png";
+    var tc=document.querySelector('meta[name="theme-color"]'); if(tc) tc.setAttribute("content",view==="travel"?"#012557":"#0B1A2B");
     renderDetail();
     if(!skipTop) window.scrollTo(0,0);
     skipTop=false;
@@ -1332,7 +1389,7 @@ var STB_CONFIG = { whatsappTravel: "966570006347", whatsappContracting: "9665700
     if(isS) h+='<section><h2>'+T("ما تشمله الخدمة","What the service covers")+'</h2><ul>'+lis(d.inc)+'</ul></section><section><h2>'+T("ما نحتاجه منك","What we need from you")+'</h2><ul>'+lis(d.need)+'</ul></section>';
     else h+='<section><h2>'+T("أبرز المعالم","Highlights")+'</h2><ul>'+lis(d.hi)+'</ul></section><section><h2>'+T("ما نرتّبه لك","What we arrange for you")+'</h2><ul>'+lis(ARR)+'</ul></section>';
     h+='</div>';
-    h+='<p class="td-note">'+(d.note?L(d.note)+" ":"")+(isS?"":T("متطلبات الدخول والتأشيرة تختلف حسب الجنسية، ونوضّحها لك عند الطلب. ","Entry and visa requirements vary by nationality; we explain them when you ask. "))+T("لا يوجد دفع عبر الموقع، ويؤكد فريقنا السعر معك قبل أي حجز.","No payment on the website; our team confirms the price with you before any booking.")+'</p>';
+    h+='<p class="td-note">'+(d.note?L(d.note)+" ":"")+(isS?"":T("متطلبات الدخول والتأشيرة تختلف حسب الجنسية، ونوضّحها لك عند الطلب. ","Entry and visa requirements vary by nationality; we explain them when you ask. "))+T("لا يوجد دفع عبر الموقع، ويؤكد فريقنا السعر معك قبل أي حجز. التقسيط متاح عبر تابي وتمارا.","No payment on the website; our team confirms the price with you before any booking. Instalments are available with Tabby and Tamara.")+'</p>';
     var ord=isS?SVC_ORDER:DST_ORDER, src=isS?SVC:DST;
     h+='<div class="td-more"><h2>'+(isS?T("خدمات أخرى","Other services"):T("وجهات أخرى","Other destinations"))+'</h2><div class="td-links">'+ord.filter(function(k){return k!==tsub.id}).map(function(k){return '<a href="#travel/'+tsub.k+'/'+k+'">'+L(src[k].n)+'</a>'}).join("")+'</div></div>';
     h+='<p class="td-back"><a href="#travel">'+T("العودة إلى صفحة العالمية","Back to the Al Alamiya page")+'</a></p></div>';
@@ -1357,7 +1414,8 @@ var STB_CONFIG = { whatsappTravel: "966570006347", whatsappContracting: "9665700
   $$('input[type="date"]').forEach(function(i){i.min=today});
   var saved=null; try{saved=localStorage.getItem("stb-lang")}catch(e){}
   skipTop=true; route();
-  if(saved==="en") setLang("en");
+  var qp=null; try{qp=new URLSearchParams(location.search).get("lang")}catch(e){}
+  if(qp==="en"||(qp!=="ar"&&saved==="en")) setLang("en");
 })();
 </script>
 </body>
