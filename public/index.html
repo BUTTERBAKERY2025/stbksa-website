@@ -714,7 +714,7 @@ body[data-view="travel"] .steps li::before{background:#C0954C;border-color:#C095
 .hero-pay b{color:#D9BE8A;font-weight:700}
 @media (max-width:700px){.pay-grid{grid-template-columns:minmax(0,1fr)}}
 body[data-tsub] #tmain{display:none}
-#request .tabs{grid-template-columns:repeat(6,minmax(0,1fr))}
+#request .tabs{grid-template-columns:repeat(5,minmax(0,1fr))}
 @media (max-width:620px){#request .tabs{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .services.six{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;border:0;border-radius:0;overflow:visible}
 .services.six .svc{border:1px solid var(--line)!important;border-top:4px solid #C0954C!important;border-radius:16px;background:var(--paper);padding:24px 22px 22px;gap:10px}
@@ -820,7 +820,7 @@ var STB_CONFIG = { whatsappTravel: "966570006347", whatsappContracting: "9665700
   var TITLES={home:["مجموعة STB","STB Group"],contracting:["STB للمقاولات والإنشاءات","STB Contracting & Construction"],travel:["العالمية للسفر والسياحة","Al Alamiya Travel & Tourism"]};
   var DESCS={home:["شركة STB: المقاولات والإنشاءات والبنية التحتية باسم STB، والسفر والسياحة باسم العالمية للسفر والسياحة.","STB: contracting, construction and infrastructure as STB, and travel and tourism as Al Alamiya Travel & Tourism."],
     contracting:["STB للمقاولات والإنشاءات: الأعمال الإنشائية، البنية التحتية لشبكات الاتصالات والمياه والصرف الصحي، التشطيب والصيانة. اطلب عرض سعر.","STB Contracting & Construction: construction works, telecom, water and sewage infrastructure, finishing and maintenance. Request a quotation."],
-    travel:["العالمية للسفر والسياحة: طيران، فنادق، باقات سياحية، تأشيرات سياحية وشنغن، تأجير سيارات وسفر الشركات. الدفع متاح بالتقسيط عبر تابي وتمارا.","Al Alamiya Travel & Tourism: flights, hotels, holiday packages, tourist and Schengen visas, car rental and corporate travel. Pay in instalments with Tabby and Tamara."]};
+    travel:["العالمية للسفر والسياحة: طيران، فنادق، باقات سياحية، تأشيرات سياحية وشنغن، وخدمات الشركات. الدفع متاح بالتقسيط عبر تابي وتمارا.","Al Alamiya Travel & Tourism: flights, hotels, holiday packages, tourist and Schengen visas and corporate services. Pay in instalments with Tabby and Tamara."]};
   function T(ar,en){return lang==="ar"?ar:en}
 
   function setLang(l){
@@ -919,7 +919,7 @@ var STB_CONFIG = { whatsappTravel: "966570006347", whatsappContracting: "9665700
 
   var booking=!$("#request")?{showForm:function(){},hideError:function(){}}:Ticket({wakey:"whatsappTravel",root:"#request",form:"#reqForm",result:"#result",error:"#formError",summary:"#summary",wa:"#waLink",copy:"#copyBtn",edit:"#editBtn",
     head:function(){
-      var names={flight:T("طيران","Flight"),hotel:T("فندق","Hotel"),package:T("باقة سياحية","Holiday package"),visa:T("تأشيرة","Visa"),car:T("تأجير سيارة وتوصيل مطار","Car rental & airport transfer"),group:T("خدمات الشركات والمؤسسات","Corporate & institutional services")};
+      var names={flight:T("طيران","Flight"),hotel:T("فندق","Hotel"),package:T("باقة سياحية","Holiday package"),visa:T("تأشيرة","Visa"),group:T("خدمات الشركات والمؤسسات","Corporate & institutional services")};
       return [T("طلب حجز جديد من موقع العالمية للسفر والسياحة","New booking request from the Al Alamiya Travel & Tourism website"), T("الخدمة: ","Service: ")+names[tab]];
     }});
   if($("#quote")) Ticket({wakey:"whatsappContracting",root:"#quote",form:"#quoteForm",result:"#qResult",error:"#qError",summary:"#qSummary",wa:"#qWa",copy:"#qCopy",edit:"#qEdit",
@@ -983,17 +983,12 @@ var STB_CONFIG = { whatsappTravel: "966570006347", whatsappContracting: "9665700
       inc:[["تأشيرات سياحية لمختلف الدول","Tourist visas for many countries"],["تأشيرة شنغن للدول الأوروبية","Schengen visa for European countries"],["مراجعة المستندات وتعبئة النماذج","Document review and form filling"],["المساعدة في حجز موعد التقديم","Help with booking the submission appointment"],["تأمين السفر وحجوزات الطيران والفندق المطلوبة للملف","Travel insurance and the flight and hotel bookings the file requires"]],
       need:[["الدولة المقصودة وتاريخ السفر","Destination country and travel date"],["صورة جواز سفر ساري المفعول","Copy of a valid passport"],["الجنسية ومكان الإقامة","Nationality and place of residence"],["المستندات التي تطلبها السفارة (نرسل لك القائمة)","The documents the embassy asks for (we send you the list)"]],
       note:["قرار منح التأشيرة ومدة معالجتها يعودان إلى السفارة أو الجهة المختصة.","The visa decision and its processing time rest with the embassy or the competent authority."]},
-    cars:{tab:"car",n:["تأجير السيارات وتوصيل المطار","Car rental and airport transfers"],
-      lead:["استقبال وتوصيل من المطار وإليه، وسيارات بسائق أو بدون سائق في وجهتك.","Airport pick-up and drop-off, and cars with or without a driver at your destination."],
-      inc:[["استقبال وتوصيل من المطار وإليه","Airport pick-up and drop-off"],["تأجير سيارات بسائق","Car rental with a driver"],["تأجير سيارات بدون سائق","Self-drive car rental"],["تنقلات بين المدن","Transfers between cities"],["سيارات عائلية وحافلات للمجموعات","Family cars and coaches for groups"]],
-      need:[["المدينة","City"],["التاريخ والوقت، ورقم الرحلة عند الاستقبال","Date and time, and the flight number for pick-ups"],["عدد الركاب والحقائب","Number of passengers and bags"],["مدة التأجير","Rental period"]],
-      note:["التأجير بدون سائق يتطلب رخصة قيادة سارية وفق شروط شركة التأجير.","Self-drive rental requires a valid driving licence under the rental company's terms."]},
     corporate:{tab:"group",n:["خدمات الشركات والمؤسسات","Corporate and institutional services"],
       lead:["ننظّم سفر موظفي شركتكم وعمالتها على مدار السنة بعقد واحد: تذاكر بأسعار مخفضة، تُحجز حسب جداول الإجازات لديكم ووفق سياسة شركتكم.","We organise the travel of your employees and workforce all year round under one contract: reduced-fare tickets, booked to your leave schedules and your company policy."],
       inc:[["عقود سنوية مع الشركات والمؤسسات بأسعار تذاكر مخفضة","Annual contracts with companies and institutions at reduced ticket fares"],["حجز تذاكر الموظفين والعمالة مسبقاً حسب جداول الإجازات","Advance booking of employee and workforce tickets to the leave schedules"],["تطبيق سياسة الشركة في درجة السفر واستحقاق التذاكر","Your company policy applied to travel class and ticket entitlement"],["تذاكر الإجازات السنوية والسفر النهائي وقدوم الموظفين الجدد","Tickets for annual leave, final exit and new joiners"],["رحلات المجموعات والوفود والمؤتمرات","Trips for groups, delegations and conferences"],["مسؤول واحد لمتابعة طلبات شركتكم","One contact for your company's requests"]],
       need:[["اسم الشركة أو المؤسسة","Name of the company or institution"],["عدد الموظفين والعمالة والوجهات المعتادة","Number of employees and workforce, and the usual destinations"],["جداول الإجازات المعتمدة","Approved leave schedules"],["سياسة السفر المعمول بها لديكم","Your current travel policy"]]}
   };
-  var SVC_ORDER=["flights","hotels","packages","visas","cars","corporate"];
+  var SVC_ORDER=["flights","hotels","packages","visas","corporate"];
   var U="https://images.unsplash.com/photo-", Q="?auto=format&fit=crop&w=1200&h=700&q=70";
   var DST={
     alula:{n:["العلا","AlUla"],c:"ULH",img:"1733757361453-5f493624a734",
