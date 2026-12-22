@@ -213,6 +213,27 @@ section.block{padding-block:72px;scroll-margin-top:72px}
 .pass p{color:var(--muted);font-size:15px;line-height:1.6}
 .pass button{margin-top:auto;align-self:flex-start;padding:8px 0 0;border:0;background:none;font:700 16px var(--display);color:var(--sky-deep);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px;cursor:pointer}
 </style>
+<style id="alamiya-europe">
+.corp-wf{margin-top:26px;background:rgba(255,255,255,.07);border:1px solid rgba(217,190,138,.5);border-radius:18px;padding:22px}
+.corp-wf h3{font:700 21px/1.4 var(--display);color:#D9BE8A;margin:0 0 6px}
+.corp-wf p{margin:0;font-size:15.5px;line-height:1.85;color:#E3E9F3}
+.corp-flow{list-style:none;counter-reset:cf;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.corp-flow li{counter-increment:cf;background:#fff;border-radius:14px;padding:14px;border-top:4px solid #C0954C;display:flex;flex-direction:column;gap:2px}
+.corp-flow li::before{content:counter(cf);font:800 16px Montserrat,var(--body);color:#80601F}
+.corp-flow b{font:700 16.5px var(--display);color:#012557}
+.corp-flow span{font-size:14px;line-height:1.65;color:#4B5B78}
+.eu-box{margin-top:22px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;background:#EEF2F9;border-radius:22px;padding:28px;border-inline-start:6px solid #C0954C}
+.eu-box h3{font:700 19px var(--display);color:#012557;margin:0 0 12px}
+.eu-chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.eu-chips li{background:#fff;color:#012557;font-weight:700;font-size:15px;padding:7px 16px;border-radius:999px}
+.eu-list{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-weight:700;color:#012557;font-size:15.5px}
+.eu-list li{position:relative;padding-inline-start:26px}
+.eu-list li::before{content:"";position:absolute;inset-inline-start:3px;top:.5em;width:11px;height:6px;border-left:2.5px solid #80601F;border-bottom:2.5px solid #80601F;transform:rotate(-45deg)}
+.eu-cta{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px}
+#europe .eu-cta .btn{background:#012557;color:#fff;border:1.5px solid #012557;font-weight:700}
+#europe .eu-cta .btn.alt{background:none;color:#012557}
+@media (max-width:900px){.corp-flow{grid-template-columns:repeat(2,minmax(0,1fr))}.corp-wf{padding:16px}.eu-box{grid-template-columns:minmax(0,1fr);padding:20px;gap:20px}}
+</style>
 <style>
 #steps{background:var(--ink);color:#fff}
 #steps .eyebrow{color:var(--aqua)}
